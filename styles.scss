@@ -158,21 +158,27 @@ a:hover {
   border-top: 4px solid $margins-purple;
   transition: border-color 0.15s ease, transform 0.15s ease;
 }
-#listing-projects .g-col-1[data-categories~="featured"] .quarto-grid-item.card {
+#listing-team .category-featured .quarto-grid-item.card {
   background: $margins-purple;
   border-top: 4px solid #fff;
 }
 .quarto-grid-item.card:hover {
-  border-top-color: $margins-yellow;
-  transform: translateY(-2px);
+  border-top-color: $margins-yellow !important;
+  transform: translateY(-2px) !important;
 }
 .quarto-grid-item .card-title {
   font-weight: 700;
 }
+#listing-team .category-featured .quarto-grid-item .card-title {
+  color: #fff;
+}
 .quarto-grid-item .card-subtitle {
   color: $margins-purple;
 }
-#listing-projects .g-col-1[data-categories~="featured"] .quarto-grid-item .card-subtitle {
+#listing-team .category-featured .quarto-grid-item .card-subtitle {
+  color: $margins-yellow;
+}
+#listing-team .category-featured .quarto-grid-item .card-text {
   color: #fff;
 }
 

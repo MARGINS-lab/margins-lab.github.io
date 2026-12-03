@@ -1,6 +1,13 @@
 <script>
 document.addEventListener("DOMContentLoaded", function () {
 
+  document.querySelectorAll(".quarto-listing .g-col-1[data-categories]").forEach(function (item) {
+    atob(item.dataset.categories).split(/[,\s]+/).forEach(function (category) {
+      var className = category.toLowerCase().replace(/[^a-z0-9_-]+/g, "-");
+      if (className) item.classList.add("category-" + className);
+    });
+  });
+
   // 1. Links to other websites open in a new tab (everywhere: page text, menu, profile buttons).
   document.querySelectorAll("a[href]").forEach(function (link) {
     var url;
