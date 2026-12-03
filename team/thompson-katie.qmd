@@ -1,0 +1,33 @@
+---
+title: "Katie Thompson"
+subtitle: "Postdoctoral Research Fellow in Population Mental Health"
+description: "Short bio (1–2 sentences) shown on the About page."
+image: ../images/team/thompson-katie.jpg   # replace this file with the headshot (same name)
+about:
+  template: trestles
+  image-shape: rounded
+  image-width: 14em
+  links:
+    - icon: building
+      text: UCL profile
+      href: https://profiles.ucl.ac.uk/108248-katherine-thompson
+    - icon: globe
+      text: Website
+      href: https://knthompson26.github.io/
+    - icon: github
+      text: GitHub
+      href: https://github.com/knthompson26
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.co.uk/citations?user=xD4dn1IAAAAJ&hl=en
+    # More options (remove the # at the start of each line to use one):
+    # - text: Bluesky
+    #   href: https://bsky.app/profile/...
+    # - icon: linkedin
+    #   text: LinkedIn
+    #   href: https://...
+---
+
+<!-- EDIT ME: longer bio. -->
+
+Katie is a Postdoctoral Research Fellow in Population Mental Health working on [Bridging Divides 2](../projects/bridging-divides-2.qmd).

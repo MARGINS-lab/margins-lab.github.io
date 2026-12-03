@@ -1,0 +1,42 @@
+---
+pagetitle: "MARGINS lab"
+listing:
+  id: latest-news
+  contents: news/*.qmd
+  type: default
+  sort: "date desc"
+  max-items: 3
+  fields: [date, title, description]
+  date-format: "D MMMM YYYY"
+---
+
+```{=html}
+<div class="hero">
+  <svg class="hero-mark" viewBox="0 0 200 200" role="img" aria-label="MARGINS lab logo">
+    <polygon points="12.5,90.3 179.9,48.4 187.5,79.1 20.1,121" fill="#7A3E9D"/>
+    <polygon points="146.9,15 167.7,181.1 136.3,185 115.5,18.9" fill="#F2B705"/>
+    <polygon points="121.1,63.1 152,55.4 155.9,87 125,94.7" fill="#17151F" stroke="#17151F" stroke-width="0.6" stroke-linejoin="round"/>
+  </svg>
+  <div class="wordmark">
+    <span class="wm-margins">margins</span>
+    <span class="wm-lab">lab</span>
+  </div>
+</div>
+<p class="tagline">Making inequalities in population mental health visible</p>
+```
+
+<!-- EDIT ME: replace this paragraph with a short presentation of the group (3–5 sentences). -->
+
+We are a research group at the [UCL Centre for Longitudinal Studies](https://cls.ucl.ac.uk). We study how social and structural inequalities shape population mental health, using existing data from large studies such as the Millennium Cohort Study and Understanding Society.
+
+Our name reflects two sides of our work: looking at the margins, where intersecting inequalities are often hidden, and the statistical methods that can marginalise these groups in research.
+
+[Meet the team →](about.qmd){.btn .btn-outline-primary}
+[Our projects →](projects.qmd){.btn .btn-outline-primary}
+
+## Latest news
+
+::: {#latest-news}
+:::
+
+[See all news →](news.qmd)

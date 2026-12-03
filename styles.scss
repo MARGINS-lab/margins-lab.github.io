@@ -1,0 +1,328 @@
+/*-- scss:defaults --*/
+
+// Raleway: the typeface of the MARGINS lab logo, used across the whole site
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+// ---- MARGINS palette (from the chosen logo) ----
+$margins-offwhite: #FAF8F4;  // background
+$margins-ink:      #17151F;  // main text, and the overlap in the logo mark
+$margins-purple:   #7A3E9D;  // links, buttons, accents
+$margins-yellow:   #F2B705;  // decorative details only (too light for text on off-white)
+$margins-muted:    #5A5566;  // secondary text; also the "lab" in the wordmark
+$margins-line:     #E4E0D8;  // borders and dividers
+
+$font-family-sans-serif: 'Raleway', system-ui, -apple-system, 'Segoe UI', sans-serif;
+$headings-font-family: 'Raleway', sans-serif;
+$headings-font-weight: 700;
+$headings-color: $margins-ink;
+
+$body-bg: $margins-offwhite;
+$body-color: $margins-ink;
+$primary: $margins-purple;
+$secondary: $margins-muted;
+$link-color: $margins-purple;
+$border-color: $margins-line;
+
+$navbar-bg: $margins-offwhite;
+$navbar-fg: $margins-ink;
+$navbar-hl: $margins-purple;
+$footer-bg: $margins-offwhite;
+$footer-fg: $margins-muted;
+
+$callout-color-note: $margins-purple;
+
+/*-- scss:rules --*/
+
+// Raleway's default numbers sit at different heights (old-style); use regular ones for dates and references
+body {
+  font-variant-numeric: lining-nums;
+  font-feature-settings: "lnum" 1;
+}
+
+// ---------- Navbar ----------
+// Off-white, with a double purple + yellow rule underneath
+.navbar {
+  border-bottom: 3px solid $margins-purple;
+  box-shadow: 0 3px 0 0 $margins-yellow;
+}
+.navbar-brand .navbar-logo {
+  max-height: 40px;
+}
+// Wordmark: "margins" (bold) stacked over "lab" (regular, grey), right-aligned, as in the logo
+.navbar-title {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-weight: 700;
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+  line-height: 0.92;
+  color: $margins-ink !important;
+}
+.navbar-title::after {
+  content: "lab";
+  font-weight: 400;
+  font-size: 0.68em;          // same ratio as the logo (52px vs 76px)
+  color: $margins-muted;
+}
+.navbar .nav-link {
+  font-weight: 500;
+}
+.navbar .nav-link.active {
+  color: $margins-purple !important;
+  box-shadow: inset 0 -3px 0 $margins-yellow;
+}
+
+// ---------- Home page logo ----------
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 1.5rem 0 0.5rem;
+}
+.hero-mark {
+  width: 130px;
+  height: 130px;
+  flex-shrink: 0;
+}
+.wordmark {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 0.92;
+  letter-spacing: -0.02em;
+}
+.wm-margins {
+  font-size: 4.5rem;
+  font-weight: 700;
+  color: $margins-ink;
+}
+.wm-lab {
+  font-size: 3.08rem;         // 52/76 of "margins"
+  font-weight: 400;
+  color: $margins-muted;
+}
+.tagline {
+  text-align: center;
+  color: $margins-purple;
+  font-weight: 500;
+  font-size: 1.2rem;
+  margin-bottom: 2.5rem;
+}
+@media (max-width: 576px) {
+  .hero-mark { width: 84px; height: 84px; }
+  .wm-margins { font-size: 3rem; }
+  .wm-lab { font-size: 2.05rem; }
+}
+
+// ---------- Headings ----------
+.quarto-title .subtitle {
+  color: $margins-purple;
+  font-weight: 500;
+}
+h2 {
+  border-bottom: none !important;
+  margin-top: 2.5rem;
+}
+h2::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 4px;
+  background: $margins-yellow;
+  margin-top: 0.4rem;
+}
+
+// Links: yellow underline on hover
+a:hover {
+  text-decoration-color: $margins-yellow;
+  text-decoration-thickness: 2px;
+}
+
+// ---------- Buttons ----------
+.btn {
+  margin: 0.25rem 0.5rem 0.25rem 0;
+  font-weight: 600;
+}
+.btn-outline-primary:hover {
+  color: $margins-offwhite;
+  box-shadow: 0 3px 0 $margins-yellow;
+}
+
+// ---------- Cards (team members and projects) ----------
+// White card, purple top edge that turns yellow on hover
+.quarto-grid-item.card {
+  background: #fff;
+  border: 1px solid $margins-line;
+  border-top: 4px solid $margins-purple;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+.quarto-grid-item.card:hover {
+  border-top-color: $margins-yellow;
+  transform: translateY(-2px);
+}
+.quarto-grid-item .card-title {
+  font-weight: 700;
+}
+.quarto-grid-item .card-subtitle {
+  color: $margins-purple;
+}
+
+// Project cards: show the whole logo/image (no cropping) on a white panel
+#listing-projects .card-img-top {
+  background: #fff;
+  border-bottom: 1px solid $margins-line;
+}
+#listing-projects .card-img-top img {
+  object-fit: contain;
+  padding: 0.5rem;
+}
+
+// ---------- News feed ----------
+.listing-date {
+  color: $margins-muted;
+}
+.quarto-post {
+  border-bottom: 1px solid $margins-line;
+}
+
+// ---------- About page ----------
+.group-photo {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  border-bottom: 4px solid $margins-yellow;
+}
+#listing-team img {
+  object-fit: cover;
+  object-position: center top;
+}
+
+// ---------- Individual team member pages (icons and links) ----------
+.about-entity .about-link {
+  color: $margins-purple;
+  border: 1px solid $margins-line;
+  background: #fff;
+  font-weight: 500;
+}
+.about-entity .about-link:hover {
+  color: $margins-ink;
+  border-color: $margins-yellow;
+  background: rgba($margins-yellow, 0.18);
+  text-decoration: none;
+}
+// Bluesky butterfly icon, added to any link to bsky.app (not all Quarto versions include it)
+.about-entity .about-link[href*="bsky.app"]::before {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-right: 0.35em;
+  vertical-align: -0.125em;
+  background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.468 1.948C5.303 3.325 7.276 6.118 8 7.616c.725-1.498 2.698-4.29 4.532-5.668C13.855.955 16 .186 16 2.632c0 .489-.28 4.105-.444 4.692-.572 2.04-2.653 2.561-4.504 2.246 3.236.551 4.06 2.375 2.281 4.2-3.376 3.464-4.852-.87-5.23-1.98-.07-.204-.103-.3-.103-.218 0-.081-.033.014-.102.218-.379 1.11-1.855 5.444-5.231 1.98-1.778-1.825-.955-3.65 2.28-4.2-1.85.315-3.932-.205-4.503-2.246C.28 6.737 0 3.12 0 2.632 0 .186 2.145.955 3.468 1.948'/%3E%3C/svg%3E") no-repeat center / contain;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.468 1.948C5.303 3.325 7.276 6.118 8 7.616c.725-1.498 2.698-4.29 4.532-5.668C13.855.955 16 .186 16 2.632c0 .489-.28 4.105-.444 4.692-.572 2.04-2.653 2.561-4.504 2.246 3.236.551 4.06 2.375 2.281 4.2-3.376 3.464-4.852-.87-5.23-1.98-.07-.204-.103-.3-.103-.218 0-.081-.033.014-.102.218-.379 1.11-1.855 5.444-5.231 1.98-1.778-1.825-.955-3.65 2.28-4.2-1.85.315-3.932-.205-4.503-2.246C.28 6.737 0 3.12 0 2.632 0 .186 2.145.955 3.468 1.948'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+.about-entity .about-image {
+  border-bottom: 4px solid $margins-yellow;
+}
+
+// ---------- Publications lists (Outputs page and project pages) ----------
+.pub-list {
+  margin: 0 0 1.5rem;
+  padding: 0;
+}
+.pub-item {
+  padding: 0.9rem 0 0.9rem 1rem;
+  border-left: 3px solid $margins-line;
+  margin-bottom: 0.6rem;
+  transition: border-color 0.15s ease;
+}
+.pub-item:hover {
+  border-left-color: $margins-yellow;
+}
+.pub-authors {
+  font-size: 0.9rem;
+  color: $margins-muted;
+}
+.pub-authors strong {
+  color: $margins-ink;
+}
+.pub-title {
+  display: block;
+  font-weight: 600;
+  margin: 0.15rem 0;
+  text-decoration: none;
+}
+.pub-source {
+  font-size: 0.9rem;
+}
+.pub-project {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0.05rem 0.55rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: $margins-purple;
+  background: rgba($margins-purple, 0.08);
+  border: 1px solid rgba($margins-purple, 0.25);
+  border-radius: 999px;
+  vertical-align: 0.05em;
+}
+.pub-type {
+  display: none;              // only shown on project pages, where sections are mixed
+  margin-left: 0.5rem;
+  padding: 0.05rem 0.55rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: $margins-ink;
+  background: rgba($margins-yellow, 0.25);
+  border-radius: 999px;
+  vertical-align: 0.05em;
+}
+#listing-project-outputs .pub-type { display: inline-block; }
+#listing-project-outputs .pub-project { display: none; }   // redundant on the project's own page
+.pub-empty {
+  color: $margins-muted;
+  font-style: italic;
+}
+
+// ---------- "On this page" menu (Outputs page) ----------
+#TOC .nav-link.active,
+#TOC a.active {
+  color: $margins-purple !important;
+  border-left-color: $margins-yellow !important;
+  font-weight: 600;
+}
+
+// ---------- Drop-down menus in the navbar ----------
+.navbar .dropdown-menu {
+  background: $margins-offwhite;
+  border: 1px solid $margins-line;
+  border-top: 3px solid $margins-purple;
+}
+// On computers, open the menu on hover (and when tabbing through with the keyboard)
+@media (hover: hover) and (min-width: 992px) {
+  .navbar .dropdown:hover > .dropdown-menu,
+  .navbar .dropdown:focus-within > .dropdown-menu {
+    display: block;
+    margin-top: 0;
+  }
+}
+.navbar .dropdown-item:hover,
+.navbar .dropdown-item:focus {
+  background: rgba($margins-yellow, 0.18);
+  color: $margins-ink;
+}
+
+// ---------- Footer and small touches ----------
+.nav-footer {
+  border-top: 1px solid $margins-line;
+}
+blockquote {
+  border-left: 4px solid $margins-yellow;
+}
+::selection {
+  background: rgba($margins-yellow, 0.45);
+}

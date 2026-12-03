@@ -1,0 +1,7 @@
+---
+title: "Our new website is live"
+date: 2026-12-03
+description: "Welcome to the MARGINS lab website, where we'll share our projects, outputs and news."
+---
+
+Welcome to the MARGINS lab website. Here you'll find information about our team, our projects and our latest outputs. We'll post updates here as our work develops.

@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Outputs – MARGINS lab</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./images/logo-mark.svg" rel="icon" type="image/svg+xml">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-3bc7baff62b9eb6a1863fdf44f5b4dda.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-pubs-articles .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-authors','listing-journal','listing-details','listing-date','listing-type','listing-project',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      
+      searchColumns: ["listing-title","listing-authors","listing-journal","listing-details","listing-date","listing-type","listing-project"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-pubs-articles'] = new List('listing-pubs-articles', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-pubs-preprints .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-authors','listing-journal','listing-date','listing-type','listing-project',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      
+      searchColumns: ["listing-title","listing-authors","listing-journal","listing-date","listing-type","listing-project"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-pubs-preprints'] = new List('listing-pubs-preprints', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-pubs-protocols .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-authors','listing-journal','listing-details','listing-date','listing-type','listing-project',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      
+      searchColumns: ["listing-title","listing-authors","listing-journal","listing-details","listing-date","listing-type","listing-project"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-pubs-protocols'] = new List('listing-pubs-protocols', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-pubs-reports .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: [{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: [],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-pubs-reports'] = new List('listing-pubs-reports', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-pubs-media .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: [{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: [],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-pubs-media'] = new List('listing-pubs-media', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./images/logo-mark.svg" alt="MARGINS lab logo" class="navbar-logo light-content">
+    <img src="./images/logo-mark.svg" alt="MARGINS lab logo" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">margins</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text">About us</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./projects.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-outputs" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Outputs</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-outputs">    
+        <li>
+    <a class="dropdown-item" href="./outputs.html">
+ <span class="dropdown-text">All outputs</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="./outputs.html#peer-reviewed-articles">
+ <span class="dropdown-text">Peer-reviewed articles</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./outputs.html#preprints">
+ <span class="dropdown-text">Preprints</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./outputs.html#protocols">
+ <span class="dropdown-text">Protocols and pre-registrations</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./outputs.html#reports">
+ <span class="dropdown-text">Reports and policy briefs</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./outputs.html#media">
+ <span class="dropdown-text">Blogs, media and talks</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./lab-manual.html"> 
+<span class="menu-text">Lab manual</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/MARGINS-lab"> <i class="bi bi-github" role="img" aria-label="MARGINS lab on GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#peer-reviewed-articles" id="toc-peer-reviewed-articles" class="nav-link active" data-scroll-target="#peer-reviewed-articles">Peer-reviewed articles</a></li>
+  <li><a href="#preprints" id="toc-preprints" class="nav-link" data-scroll-target="#preprints">Preprints</a></li>
+  <li><a href="#protocols" id="toc-protocols" class="nav-link" data-scroll-target="#protocols">Protocols and pre-registrations</a></li>
+  <li><a href="#reports" id="toc-reports" class="nav-link" data-scroll-target="#reports">Reports and policy briefs</a></li>
+  <li><a href="#media" id="toc-media" class="nav-link" data-scroll-target="#media">Blogs, media and talks</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Outputs</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!--
+All outputs live in publications.yml. Each entry has a 'type' that decides which section it appears in:
+  article = peer-reviewed article, preprint, protocol, report, media.
+Add 'project:' to tag an output with a project: it then also appears on that project's page.
+The headings below have fixed IDs in {#...} that the Outputs menu links to; keep them if you rename a heading.
+-->
+<p>Names of lab members are shown in <strong>bold</strong>. Outputs linked to one of our <a href="./projects.html">projects</a> are labelled with the project name.</p>
+<section id="peer-reviewed-articles" class="level2">
+<h2 class="anchored" data-anchor-id="peer-reviewed-articles">Peer-reviewed articles</h2>
+<div id="listing-pubs-articles" class="quarto-listing quarto-listing-container-custom">
+
+<ul class="pub-list list-unstyled">
+
+  <li class="pub-item" data-index="0" data-listing-date-sort="1789426800000">
+    <div class="pub-authors">Narita ZC, Knowles G, Sawyer SM, Yamasaki S, <strong>Moreno-Agostino D</strong>, DeVylder J, Niimura J, Nakajima N, Yamaguchi S, Hosozawa M, Nakanishi M, Sawai Y, Nagaoka D, Sasaki R, Zhou R, Yamane N, Cosse J, Stanyon D, Goto H, Tanaka R, Uno A, Usami S, Ando S, Hiraiwa-Hasegawa M, Furukawa TA, Shinozaki T, Kasai K, Patel V, Nishida A, Bridging Divides Young Persons Advisory Group, Nakaegawa Y, Muramatsu Y, Suzuki R, Katoono N, Oyamada K, Kataoka R, Takada K (2026).</div>
+    <a class="pub-title" href="https://doi.org/10.1038/s41562-026-02578-2">Loneliness and desire for thinness explain sex differences in adolescent internalizing problems</a>
+    <div class="pub-source">
+      <em>Nature Human Behaviour</em>, 10(11), 2305–2316
+      
+      
+      <span class="pub-project">Bridging Divides 2</span>
+    </div>
+  </li>
+
+  <li class="pub-item" data-index="1" data-listing-date-sort="1785798000000">
+    <div class="pub-authors"><strong>Metherell TE</strong>, Kurten S, Ghai S, Ploubidis GB, <strong>Moreno-Agostino D</strong>, Orben A (2026).</div>
+    <a class="pub-title" href="https://doi.org/10.1007/s00127-026-03101-8">Children’s social connections, internet usage and mental health during the COVID-19 pandemic in the Global South: evidence from Disrupting Harm</a>
+    <div class="pub-source">
+      <em>Social Psychiatry and Psychiatric Epidemiology</em>, 61(12), 2669–2682
+      
+      
+      
+    </div>
+  </li>
+
+  <li class="pub-item" data-index="2" data-listing-date-sort="1779318000000">
+    <div class="pub-authors">Gimeno L, <strong>Moreno-Agostino D</strong>, Danka M, Guo Y, Goisis A, Dowd JB, Ploubidis GB (2026).</div>
+    <a class="pub-title" href="https://doi.org/10.1080/00324728.2026.2652038">The generational health drift: A systematic review of evidence from the British birth cohort studies</a>
+    <div class="pub-source">
+      <em>Population Studies</em>
+      
+      
+      
+    </div>
+  </li>
+
+  <li class="pub-item" data-index="3" data-listing-date-sort="1774998000000">
+    <div class="pub-authors"><strong>Moreno-Agostino D</strong>, Di Gessa G (2026).</div>
+    <a class="pub-title" href="https://doi.org/10.1016/j.jadr.2025.101012">Mental health in adults aged 50+ since the COVID-19 pandemic: Are we (all) back to ‘normal’? evidence from England</a>
+    <div class="pub-source">
+      <em>Journal of Affective Disorders Reports</em>, 24, 101012
+      
+      
+      
+    </div>
+  </li>
+
+  <li class="pub-item" data-index="4" data-listing-date-sort="1772064000000">
+    <div class="pub-authors"><strong>Moreno-Agostino D</strong>, Khan N, De Rubeis V, Jacob CM, Banati P, Sadana R, Prina M (2026).</div>
+    <a class="pub-title" href="https://doi.org/10.1038/s44220-026-00592-x">An umbrella review of psychological capacity and mental health trajectories across the life course</a>
+    <div class="pub-source">
+      <em>Nature Mental Health</em>, 4(3), 451–468
+      
+      
+      
+    </div>
+  </li>
+
+  <li class="pub-item" data-index="5" data-listing-date-sort="1771891200000">
+    <div class="pub-authors"><strong>Metherell TE</strong>, Ploubidis GB, <strong>Moreno-Agostino D</strong> (2026).</div>
+    <a class="pub-title" href="https://doi.org/10.1007/s10654-026-01366-6">Associations between early-life mental health and abnormal sleep duration in midlife: findings from a prospective cohort study in Great Britain</a>
+    <div class="pub-source">
+      <em>European Journal of Epidemiology</em>, 41(6), 789–798
+      
+      
+      
+    </div>
+  </li>
+
+  <li class="pub-item" data-index="6" data-listing-date-sort="1767225600000">
+    <div class="pub-authors"><strong>Moreno-Agostino D</strong>, Ploubidis GB, Das-Munshi J (2026).</div>
+    <a class="pub-title" href="https://doi.org/10.1016/j.socscimed.2025.118830">COVID-19, economic downturn, and long-term trajectories of population mental health: Evidence from two nationally representative British birth cohorts at the intersection of gender and socioeconomic position</a>
+    <div class="pub-source">
+      <em>Social Science &amp; Medicine</em>, 389, 118830
+      
+      
+      <span class="pub-project">Making the margins visible</span>
+    </div>
+  </li>
+
+  <li class="pub-item" data-index="7" data-listing-date-sort="1743980400000">
+    <div class="pub-authors">Latham RM, Arseneault L, Ploubidis GB, Das-Munshi J, <strong>Moreno-Agostino D</strong>, Bakolis I, Blangis F, Fisher HL (2025).</div>
+    <a class="pub-title" href="https://doi.org/10.1017/S0954579425000203">Understanding and mitigating associations between childhood neighborhood deprivation and adolescent mental health in two UK birth cohorts</a>
+    <div class="pub-source">
+      <em>Development and Psychopathology</em>, 37(5), 2502–2516
+      
+      
+      
+    </div>
+  </li>
+
+  <li class="pub-item" data-index="8" data-listing-date-sort="1743462000000">
+    <div class="pub-authors">Knowles G, Stanyon D, Yamasaki S, Miyashita M, Gayer-Anderson C, Endo K, Usami S, Niimura J, Nakajima N, Baba K, Richards TS, Kitisu J, Hashi A, Clement-Gbede KS, Tettey N, Davis S, Lowis K, Buckley V, <strong>Moreno-Agostino D</strong>, Putzgruber E, Crudgington H, Woodhead C, Priestley K, Keyes KM, Dyer J, Ando S, Kasai K, Hiraiwa-Hasegawa M, Morgan C, Nishida A (2025).</div>
+    <a class="pub-title" href="https://doi.org/10.1016/S2352-4642(25)00059-8">Trajectories of depressive symptoms among young people in London, UK, and Tokyo, Japan: a longitudinal cross-cohort study</a>
+    <div class="pub-source">
+      <em>The Lancet Child &amp; Adolescent Health</em>, 9(4), 224–233
+      
+      
+      
+    </div>
+  </li>
+
+  <li class="pub-item" data-index="9" data-listing-date-sort="1733270400000">
+    <div class="pub-authors"><strong>Moreno-Agostino D</strong>, Chanfreau J, Knowles G, Pelikh A, Das-Munshi J, Ploubidis GB (2024).</div>
+    <a class="pub-title" href="https://doi.org/10.1192/bjo.2024.817">Gender inequalities in the disruption of long-term life satisfaction trajectories during the COVID-19 pandemic and the role of time use: evidence from a prospective cohort study</a>
+    <div class="pub-source">
+      <em>BJPsych Open</em>, 10(6), e217
+      
+      
+      
+    </div>
+  </li>
+
+  <li class="pub-item" data-index="10" data-listing-date-sort="1674518400000">
+    <div class="pub-authors"><strong>Moreno-Agostino D</strong>, Woodhead C, Ploubidis GB, Das-Munshi J (2023).</div>
+    <a class="pub-title" href="https://doi.org/10.1007/s00127-023-02424-0">A quantitative approach to the intersectional study of mental health inequalities during the COVID-19 pandemic in UK young adults</a>
+    <div class="pub-source">
+      <em>Social Psychiatry and Psychiatric Epidemiology</em>, 59(3), 417–429
+      
+      
+      
+    </div>
+  </li>
+
+</ul>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="preprints" class="level2">
+<h2 class="anchored" data-anchor-id="preprints">Preprints</h2>
+<div id="listing-pubs-preprints" class="quarto-listing quarto-listing-container-custom">
+
+<ul class="pub-list list-unstyled">
+
+  <li class="pub-item" data-index="0" data-listing-date-sort="1792537200000">
+    <div class="pub-authors"><strong>Moreno-Agostino D</strong>, <strong>Steare T</strong>, Evans CR, Fitzsimons E, Phoenix A, Ploubidis GB, Abid U, Nawaz Y, Pant H, Fisher HL, Patalay P (2026).</div>
+    <a class="pub-title" href="https://doi.org/10.64898/2026.10.19.26365893">Intersectional inequalities in youth mental health measurement and outcomes: population-representative evidence from the UK Millennium Cohort Study</a>
+    <div class="pub-source">
+      <em>medRxiv</em>
+      <span class="pub-type">Preprint</span>
+      
+      <span class="pub-project">Making the margins visible</span>
+    </div>
+  </li>
+
+</ul>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="protocols" class="level2">
+<h2 class="anchored" data-anchor-id="protocols">Protocols and pre-registrations</h2>
+<p>Study protocols and pre-registrations set out our plans before results are known, as part of our commitment to open science.</p>
+<div id="listing-pubs-protocols" class="quarto-listing quarto-listing-container-custom">
+
+<ul class="pub-list list-unstyled">
+
+  <li class="pub-item" data-index="0" data-listing-date-sort="1783897200000">
+    <div class="pub-authors"><strong>Havers L</strong>, Das-Munshi J, <strong>Steare T</strong>, Ploubidis GB, <strong>Moreno-Agostino D</strong> (2026).</div>
+    <a class="pub-title" href="https://doi.org/10.17605/OSF.IO/YN3RK">An intersectional analysis of consent to administrative health record linkage among young people in England: findings from the Millennium Cohort Study, Next Steps, and Understanding Society</a>
+    <div class="pub-source">
+      <em>OSF Registries</em>, Secondary data preregistration
+      <span class="pub-type">Protocol</span>
+      
+      <span class="pub-project">Making the margins visible</span><span class="pub-project">CSMH Data Hub</span>
+    </div>
+  </li>
+
+  <li class="pub-item" data-index="1" data-listing-date-sort="1781478000000">
+    <div class="pub-authors"><strong>Steare T</strong>, Evans CR, Ploubidis GB, Das-Munshi J, Gohil A, Corrodus J, Fisher HL, <strong>Havers L</strong>, Becares L, Geurgas R, Patalay P, <strong>Moreno-Agostino D</strong> (2026).</div>
+    <a class="pub-title" href="https://doi.org/10.17605/OSF.IO/CB3YM">Intersectional inequalities in psychological distress in adolescents: Integrative Data Analysis of five UK Population-based Studies</a>
+    <div class="pub-source">
+      <em>OSF Registries</em>, Secondary data preregistration
+      <span class="pub-type">Protocol</span>
+      
+      <span class="pub-project">Making the margins visible</span>
+    </div>
+  </li>
+
+  <li class="pub-item" data-index="2" data-listing-date-sort="1770768000000">
+    <div class="pub-authors"><strong>Moreno-Agostino D</strong>, Evans CR, <strong>Steare T</strong>, Fitzsimons E, Ploubidis GB, Phoenix A, Nawaz Y, Pant H, Fisher HL, Patalay P (2026).</div>
+    <a class="pub-title" href="https://doi.org/10.17605/OSF.IO/U89GR">Intersectional inequalities in youth mental health measurement and outcomes: evidence from age 23 sweep of the Millennium Cohort Study, a nationally representative UK birth cohort</a>
+    <div class="pub-source">
+      <em>OSF Registries</em>, Secondary data preregistration
+      <span class="pub-type">Protocol</span>
+      
+      <span class="pub-project">Making the margins visible</span>
+    </div>
+  </li>
+
+  <li class="pub-item" data-index="3" data-listing-date-sort="1724022000000">
+    <div class="pub-authors"><strong>Metherell TE</strong>, Fassi L, Rashid R, Thornton H, Hayes J, Ploubidis GB, <strong>Moreno-Agostino D</strong> (2024).</div>
+    <a class="pub-title" href="https://doi.org/10.17605/OSF.IO/9CQVW">Mental health service use in young people and its relationship with social media use</a>
+    <div class="pub-source">
+      <em>OSF Registries</em>, Secondary data preregistration
+      <span class="pub-type">Protocol</span>
+      
+      
+    </div>
+  </li>
+
+  <li class="pub-item" data-index="4" data-listing-date-sort="1696374000000">
+    <div class="pub-authors"><strong>Schlief M</strong>, Patalay P (2023).</div>
+    <a class="pub-title" href="https://doi.org/10.17605/OSF.IO/42XNM">The impact of sexual harassment on mental health problems during late adolescence: an Australian population-based longitudinal study</a>
+    <div class="pub-source">
+      <em>OSF Registries</em>, Preregistration
+      <span class="pub-type">Protocol</span>
+      
+      
+    </div>
+  </li>
+
+  <li class="pub-item" data-index="5" data-listing-date-sort="1676851200000">
+    <div class="pub-authors"><strong>Metherell TE</strong>, Ploubidis GB, <strong>Moreno-Agostino D</strong> (2023).</div>
+    <a class="pub-title" href="https://doi.org/10.17605/OSF.IO/TF6Y3">Associations between early life mental health indicators and sleep in adulthood</a>
+    <div class="pub-source">
+      <em>OSF Registries</em>, Secondary data preregistration
+      <span class="pub-type">Protocol</span>
+      
+      
+    </div>
+  </li>
+
+</ul>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="reports" class="level2">
+<h2 class="anchored" data-anchor-id="reports">Reports and policy briefs</h2>
+<div id="listing-pubs-reports" class="quarto-listing quarto-listing-container-custom">
+
+<p class="pub-empty">Coming soon.</p>
+
+<ul class="pub-list list-unstyled">
+
+</ul>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="media" class="level2">
+<h2 class="anchored" data-anchor-id="media">Blogs, media and talks</h2>
+<div id="listing-pubs-media" class="quarto-listing quarto-listing-container-custom">
+
+<p class="pub-empty">Coming soon.</p>
+
+<ul class="pub-list list-unstyled">
+
+</ul>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+
+
+
+</section>
+
+</main> <!-- /main -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  // 1. Links to other websites open in a new tab (everywhere: page text, menu, profile buttons).
+  document.querySelectorAll("a[href]").forEach(function (link) {
+    var url;
+    try { url = new URL(link.getAttribute("href"), window.location.href); } catch (e) { return; }
+    var external = (url.protocol === "http:" || url.protocol === "https:") &&
+                   url.hostname !== window.location.hostname;
+    if (external) {
+      link.setAttribute("target", "_blank");
+      link.setAttribute("rel", "noopener");
+    }
+  });
+
+  // 2. Navbar drop-downs (e.g. Outputs):
+  //    - On computers (mouse + wide screen): the menu opens on hover (see styles.scss),
+  //      and clicking "Outputs" goes to the Outputs page.
+  //    - On phones and tablets: tapping "Outputs" opens the menu as usual ("All outputs" is the first item).
+  var desktop = window.matchMedia("(hover: hover) and (min-width: 992px)");
+  document.querySelectorAll(".navbar .dropdown").forEach(function (dropdown) {
+    var toggle = dropdown.querySelector(".dropdown-toggle");
+    var firstItem = dropdown.querySelector(".dropdown-menu a.dropdown-item");
+    if (!toggle || !firstItem) return;
+    toggle.addEventListener("click", function (event) {
+      if (desktop.matches) {
+        event.preventDefault();
+        event.stopPropagation();
+        window.location.href = firstItem.href;
+      }
+    }, true);
+  });
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© 2026 MARGINS lab</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

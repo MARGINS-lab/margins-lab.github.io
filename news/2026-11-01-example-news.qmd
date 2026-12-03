@@ -1,0 +1,7 @@
+---
+title: "Example news item (replace or delete me)"
+date: 2026-11-01
+description: "One sentence summarising the news. This appears in the news feed on the home page."
+---
+
+The full news item goes here. To add news, copy this file, rename it with the date and a short title (e.g. `2027-01-15-new-paper.qmd`), and edit the text.

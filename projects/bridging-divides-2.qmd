@@ -1,0 +1,35 @@
+---
+title: "Bridging Divides 2"
+subtitle: "Funder to be added"
+image: ../images/projects/bridging-divides-2.png   # replace this file with the project logo/image (same name)
+description: "Short summary of the project (1–2 sentences) shown on the Projects page."
+listing:
+  id: project-outputs
+  contents: ../publications.yml
+  template: ../_includes/publications.ejs
+  include:
+    project: "Bridging Divides 2"     # outputs in publications.yml tagged with this project
+  sort: "date desc"
+---
+
+[Bridging Divides website →](https://www.bridging-divides.org/){.btn .btn-outline-primary}
+
+<!-- EDIT ME: replace the placeholders below. -->
+
+## About the project
+
+Project description goes here.
+
+## Team
+
+- [Katie Thompson](../team/thompson-katie.qmd)
+- Add other team members
+
+## Outputs
+
+::: {#project-outputs}
+:::
+
+## Funding
+
+Add funder, grant reference and dates.

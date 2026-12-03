@@ -1,0 +1,154 @@
+# MARGINS lab outputs. Each entry starts with '- title:'. Newest first is easiest to maintain,
+# but the website sorts by date automatically. See the README for what each field means.
+
+- title: "Intersectional inequalities in youth mental health measurement and outcomes: population-representative evidence from the UK Millennium Cohort Study"
+  authors: "Moreno-Agostino D, Steare T, Evans CR, Fitzsimons E, Phoenix A, Ploubidis GB, Abid U, Nawaz Y, Pant H, Fisher HL, Patalay P"
+  journal: "medRxiv"
+  date: 2026-10-21
+  type: preprint
+  project: "Making the margins visible"
+  path: https://doi.org/10.64898/2026.10.19.26365893
+
+- title: "COVID-19, economic downturn, and long-term trajectories of population mental health: Evidence from two nationally representative British birth cohorts at the intersection of gender and socioeconomic position"
+  authors: "Moreno-Agostino D, Ploubidis GB, Das-Munshi J"
+  journal: "Social Science & Medicine"
+  details: "389, 118830"
+  date: 2026-01-01
+  type: article
+  project: "Making the margins visible"
+  path: https://doi.org/10.1016/j.socscimed.2025.118830
+
+- title: "Loneliness and desire for thinness explain sex differences in adolescent internalizing problems"
+  authors: "Narita ZC, Knowles G, Sawyer SM, Yamasaki S, Moreno-Agostino D, DeVylder J, Niimura J, Nakajima N, Yamaguchi S, Hosozawa M, Nakanishi M, Sawai Y, Nagaoka D, Sasaki R, Zhou R, Yamane N, Cosse J, Stanyon D, Goto H, Tanaka R, Uno A, Usami S, Ando S, Hiraiwa-Hasegawa M, Furukawa TA, Shinozaki T, Kasai K, Patel V, Nishida A, Bridging Divides Young Persons Advisory Group, Nakaegawa Y, Muramatsu Y, Suzuki R, Katoono N, Oyamada K, Kataoka R, Takada K"
+  journal: "Nature Human Behaviour"
+  details: "10(11), 2305–2316"
+  date: 2026-09-15
+  type: article
+  project: "Bridging Divides 2"
+  path: https://doi.org/10.1038/s41562-026-02578-2
+
+- title: "Children’s social connections, internet usage and mental health during the COVID-19 pandemic in the Global South: evidence from Disrupting Harm"
+  authors: "Metherell TE, Kurten S, Ghai S, Ploubidis GB, Moreno-Agostino D, Orben A"
+  journal: "Social Psychiatry and Psychiatric Epidemiology"
+  details: "61(12), 2669–2682"
+  date: 2026-08-04
+  type: article
+  path: https://doi.org/10.1007/s00127-026-03101-8
+
+- title: "The generational health drift: A systematic review of evidence from the British birth cohort studies"
+  authors: "Gimeno L, Moreno-Agostino D, Danka M, Guo Y, Goisis A, Dowd JB, Ploubidis GB"
+  journal: "Population Studies"
+  date: 2026-05-21
+  type: article
+  path: https://doi.org/10.1080/00324728.2026.2652038
+
+- title: "Mental health in adults aged 50+ since the COVID-19 pandemic: Are we (all) back to ‘normal’? evidence from England"
+  authors: "Moreno-Agostino D, Di Gessa G"
+  journal: "Journal of Affective Disorders Reports"
+  details: "24, 101012"
+  date: 2026-04-01
+  type: article
+  path: https://doi.org/10.1016/j.jadr.2025.101012
+
+- title: "An umbrella review of psychological capacity and mental health trajectories across the life course"
+  authors: "Moreno-Agostino D, Khan N, De Rubeis V, Jacob CM, Banati P, Sadana R, Prina M"
+  journal: "Nature Mental Health"
+  details: "4(3), 451–468"
+  date: 2026-02-26
+  type: article
+  path: https://doi.org/10.1038/s44220-026-00592-x
+
+- title: "Associations between early-life mental health and abnormal sleep duration in midlife: findings from a prospective cohort study in Great Britain"
+  authors: "Metherell TE, Ploubidis GB, Moreno-Agostino D"
+  journal: "European Journal of Epidemiology"
+  details: "41(6), 789–798"
+  date: 2026-02-24
+  type: article
+  path: https://doi.org/10.1007/s10654-026-01366-6
+
+- title: "Understanding and mitigating associations between childhood neighborhood deprivation and adolescent mental health in two UK birth cohorts"
+  authors: "Latham RM, Arseneault L, Ploubidis GB, Das-Munshi J, Moreno-Agostino D, Bakolis I, Blangis F, Fisher HL"
+  journal: "Development and Psychopathology"
+  details: "37(5), 2502–2516"
+  date: 2025-04-07
+  type: article
+  path: https://doi.org/10.1017/S0954579425000203
+
+- title: "Trajectories of depressive symptoms among young people in London, UK, and Tokyo, Japan: a longitudinal cross-cohort study"
+  authors: "Knowles G, Stanyon D, Yamasaki S, Miyashita M, Gayer-Anderson C, Endo K, Usami S, Niimura J, Nakajima N, Baba K, Richards TS, Kitisu J, Hashi A, Clement-Gbede KS, Tettey N, Davis S, Lowis K, Buckley V, Moreno-Agostino D, Putzgruber E, Crudgington H, Woodhead C, Priestley K, Keyes KM, Dyer J, Ando S, Kasai K, Hiraiwa-Hasegawa M, Morgan C, Nishida A"
+  journal: "The Lancet Child & Adolescent Health"
+  details: "9(4), 224–233"
+  date: 2025-04-01
+  type: article
+  path: https://doi.org/10.1016/S2352-4642(25)00059-8
+
+- title: "Gender inequalities in the disruption of long-term life satisfaction trajectories during the COVID-19 pandemic and the role of time use: evidence from a prospective cohort study"
+  authors: "Moreno-Agostino D, Chanfreau J, Knowles G, Pelikh A, Das-Munshi J, Ploubidis GB"
+  journal: "BJPsych Open"
+  details: "10(6), e217"
+  date: 2024-12-04
+  type: article
+  path: https://doi.org/10.1192/bjo.2024.817
+
+- title: "A quantitative approach to the intersectional study of mental health inequalities during the COVID-19 pandemic in UK young adults"
+  authors: "Moreno-Agostino D, Woodhead C, Ploubidis GB, Das-Munshi J"
+  journal: "Social Psychiatry and Psychiatric Epidemiology"
+  details: "59(3), 417–429"
+  date: 2023-01-24
+  type: article
+  path: https://doi.org/10.1007/s00127-023-02424-0
+# ---- Protocols and pre-registrations ----
+
+- title: "Intersectional inequalities in psychological distress in adolescents: Integrative Data Analysis of five UK Population-based Studies"
+  authors: "Steare T, Evans CR, Ploubidis GB, Das-Munshi J, Gohil A, Corrodus J, Fisher HL, Havers L, Becares L, Geurgas R, Patalay P, Moreno-Agostino D"
+  journal: "OSF Registries"
+  details: "Secondary data preregistration"
+  date: 2026-06-15
+  type: protocol
+  project: "Making the margins visible"
+  path: https://doi.org/10.17605/OSF.IO/CB3YM
+
+- title: "Intersectional inequalities in youth mental health measurement and outcomes: evidence from age 23 sweep of the Millennium Cohort Study, a nationally representative UK birth cohort"
+  authors: "Moreno-Agostino D, Evans CR, Steare T, Fitzsimons E, Ploubidis GB, Phoenix A, Nawaz Y, Pant H, Fisher HL, Patalay P"
+  journal: "OSF Registries"
+  details: "Secondary data preregistration"
+  date: 2026-02-11
+  type: protocol
+  project: "Making the margins visible"
+  path: https://doi.org/10.17605/OSF.IO/U89GR
+
+# EDIT ME: https://osf.io/5p6dr isn't public yet (it may be embargoed). When it is, copy the entry above,
+# fill in its title, authors and date, and set path: https://doi.org/10.17605/OSF.IO/5P6DR
+
+- title: "An intersectional analysis of consent to administrative health record linkage among young people in England: findings from the Millennium Cohort Study, Next Steps, and Understanding Society"
+  authors: "Havers L, Das-Munshi J, Steare T, Ploubidis GB, Moreno-Agostino D"
+  journal: "OSF Registries"
+  details: "Secondary data preregistration"
+  date: 2026-07-13
+  type: protocol
+  project: ["Making the margins visible", "CSMH Data Hub"]
+  path: https://doi.org/10.17605/OSF.IO/YN3RK
+
+- title: "Mental health service use in young people and its relationship with social media use"
+  authors: "Metherell TE, Fassi L, Rashid R, Thornton H, Hayes J, Ploubidis GB, Moreno-Agostino D"
+  journal: "OSF Registries"
+  details: "Secondary data preregistration"
+  date: 2024-08-19
+  type: protocol
+  path: https://doi.org/10.17605/OSF.IO/9CQVW
+
+- title: "Associations between early life mental health indicators and sleep in adulthood"
+  authors: "Metherell TE, Ploubidis GB, Moreno-Agostino D"
+  journal: "OSF Registries"
+  details: "Secondary data preregistration"
+  date: 2023-02-20
+  type: protocol
+  path: https://doi.org/10.17605/OSF.IO/TF6Y3
+
+- title: "The impact of sexual harassment on mental health problems during late adolescence: an Australian population-based longitudinal study"
+  authors: "Schlief M, Patalay P"
+  journal: "OSF Registries"
+  details: "Preregistration"
+  date: 2023-10-04
+  type: protocol
+  path: https://doi.org/10.17605/OSF.IO/42XNM

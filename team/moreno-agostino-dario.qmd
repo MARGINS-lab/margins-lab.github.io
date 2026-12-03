@@ -1,0 +1,38 @@
+---
+title: "Darío Moreno-Agostino"
+subtitle: "Principal Research Fellow · Lab lead"
+description: "Leads a research programme on social and structural inequalities in population mental health."
+image: ../images/team/moreno-agostino-dario.jpg   # replace this file with your headshot (same name)
+about:
+  template: trestles
+  image-shape: rounded
+  image-width: 14em
+  links:
+    - icon: building
+      text: UCL profile
+      href: https://profiles.ucl.ac.uk/83395-dar%C3%ADo-morenoagostino
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.co.uk/citations?hl=en&user=-5T8p00AAAAJ
+    - icon: github
+      text: GitHub
+      href: https://github.com/dmorenoagostino
+    - text: Bluesky        # the butterfly icon is added automatically for bsky.app links
+      href: https://bsky.app/profile/dmorenoagostino.bsky.social
+    # More options (remove the # at the start of each line to use one):
+    # - icon: globe
+    #   text: Website
+    #   href: https://...
+    # - icon: linkedin
+    #   text: LinkedIn
+    #   href: https://...
+    # - icon: person-vcard
+    #   text: ORCID
+    #   href: https://orcid.org/...
+---
+
+<!-- EDIT ME: longer bio (one or two paragraphs). The 'description' above is the short version shown on the About page. -->
+
+Darío is a Principal Research Fellow in Population Mental Health at the UCL Centre for Longitudinal Studies. He leads a research programme on social and structural inequalities in population mental health, using existing data such as the Millennium Cohort Study and Understanding Society.
+
+He leads [Making the margins visible](../projects/making-the-margins-visible.qmd).

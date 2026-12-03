@@ -1,0 +1,28 @@
+```{=html}
+<%
+// Lab members' names as they appear in the 'authors' field: these are shown in bold.
+// Add new members here (surname + initials, exactly as written in publications.yml).
+const labMembers = ["Moreno-Agostino D", "Steare T", "Thompson K", "Havers L", "Schlief M", "Metherell TE"];
+const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const boldLab = s => labMembers.reduce((out, n) => out.split(esc(n)).join("<strong>" + esc(n) + "</strong>"), esc(s));
+const typeLabel = {preprint: "Preprint", protocol: "Protocol", report: "Report", media: "Blog, media or talk"};
+const year = d => { const m = String(d || "").match(/\d{4}/); return m ? m[0] : ""; };
+%>
+<% if (items.length === 0) { %>
+<p class="pub-empty">Coming soon.</p>
+<% } %>
+<ul class="pub-list list-unstyled">
+<% for (const item of items) { %>
+  <li class="pub-item" <%= metadataAttrs(item) %>>
+    <div class="pub-authors"><%= boldLab(item.authors || "") %> (<%= year(item.date) %>).</div>
+    <a class="pub-title" href="<%- item.path %>"><%= item.title %></a>
+    <div class="pub-source">
+      <em><%= item.journal %></em><% if (item.details) { %>, <%= item.details %><% } %>
+      <% if (typeLabel[item.type]) { %><span class="pub-type"><%= typeLabel[item.type] %></span><% } %>
+      <% const projects = Array.isArray(item.project) ? item.project : (item.project ? [item.project] : []); %>
+      <% for (const pr of projects) { %><span class="pub-project"><%= pr %></span><% } %>
+    </div>
+  </li>
+<% } %>
+</ul>
+```

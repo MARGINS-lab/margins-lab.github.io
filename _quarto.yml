@@ -1,0 +1,52 @@
+project:
+  type: website
+  output-dir: docs        # GitHub Pages will publish from this folder
+
+website:
+  title: "MARGINS lab"    # used in browser tabs and search results
+  description: "MARGINS lab, a research group at the UCL Centre for Longitudinal Studies working on social and structural inequalities in population mental health"
+  favicon: images/logo-mark.svg
+  # site-url: "https://margins-lab.github.io/"   # remove the # at launch (or use your own domain)
+  navbar:
+    logo: images/logo-mark.svg
+    logo-alt: "MARGINS lab logo"
+    title: "margins"      # the stacked "lab" underneath is added in styles.scss to match the logo
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About us
+      - href: projects.qmd
+        text: Projects
+      - text: Outputs
+        menu:
+          - href: outputs.qmd
+            text: All outputs
+          - text: "---"
+          - href: outputs.qmd#peer-reviewed-articles
+            text: Peer-reviewed articles
+          - href: outputs.qmd#preprints
+            text: Preprints
+          - href: outputs.qmd#protocols
+            text: Protocols and pre-registrations
+          - href: outputs.qmd#reports
+            text: Reports and policy briefs
+          - href: outputs.qmd#media
+            text: Blogs, media and talks
+      - href: lab-manual.qmd
+        text: Lab manual
+    right:
+      - icon: github
+        href: https://github.com/MARGINS-lab
+        aria-label: "MARGINS lab on GitHub"
+  page-footer:
+    center: "© 2026 MARGINS lab"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+    toc: false
+    link-external-newwindow: true   # links to other websites open in a new tab
+    include-after-body: _includes/site-scripts.html   # hover menu + external links in new tabs

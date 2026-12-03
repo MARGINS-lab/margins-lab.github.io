@@ -1,0 +1,73 @@
+---
+title: "Outputs"
+toc: true
+toc-depth: 2
+toc-title: "On this page"
+listing:
+  - id: pubs-articles
+    contents: publications.yml
+    template: _includes/publications.ejs
+    include:
+      type: article
+    sort: "date desc"
+  - id: pubs-preprints
+    contents: publications.yml
+    template: _includes/publications.ejs
+    include:
+      type: preprint
+    sort: "date desc"
+  - id: pubs-protocols
+    contents: publications.yml
+    template: _includes/publications.ejs
+    include:
+      type: protocol
+    sort: "date desc"
+  - id: pubs-reports
+    contents: publications.yml
+    template: _includes/publications.ejs
+    include:
+      type: report
+    sort: "date desc"
+  - id: pubs-media
+    contents: publications.yml
+    template: _includes/publications.ejs
+    include:
+      type: media
+    sort: "date desc"
+---
+
+<!--
+All outputs live in publications.yml. Each entry has a 'type' that decides which section it appears in:
+  article = peer-reviewed article, preprint, protocol, report, media.
+Add 'project:' to tag an output with a project: it then also appears on that project's page.
+The headings below have fixed IDs in {#...} that the Outputs menu links to; keep them if you rename a heading.
+-->
+
+Names of lab members are shown in **bold**. Outputs linked to one of our [projects](projects.qmd) are labelled with the project name.
+
+## Peer-reviewed articles {#peer-reviewed-articles}
+
+::: {#pubs-articles}
+:::
+
+## Preprints {#preprints}
+
+::: {#pubs-preprints}
+:::
+
+## Protocols and pre-registrations {#protocols}
+
+Study protocols and pre-registrations set out our plans before results are known, as part of our commitment to open science.
+
+::: {#pubs-protocols}
+:::
+
+## Reports and policy briefs {#reports}
+
+::: {#pubs-reports}
+:::
+
+## Blogs, media and talks {#media}
+
+::: {#pubs-media}
+:::

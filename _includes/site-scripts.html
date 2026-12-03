@@ -1,0 +1,34 @@
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  // 1. Links to other websites open in a new tab (everywhere: page text, menu, profile buttons).
+  document.querySelectorAll("a[href]").forEach(function (link) {
+    var url;
+    try { url = new URL(link.getAttribute("href"), window.location.href); } catch (e) { return; }
+    var external = (url.protocol === "http:" || url.protocol === "https:") &&
+                   url.hostname !== window.location.hostname;
+    if (external) {
+      link.setAttribute("target", "_blank");
+      link.setAttribute("rel", "noopener");
+    }
+  });
+
+  // 2. Navbar drop-downs (e.g. Outputs):
+  //    - On computers (mouse + wide screen): the menu opens on hover (see styles.scss),
+  //      and clicking "Outputs" goes to the Outputs page.
+  //    - On phones and tablets: tapping "Outputs" opens the menu as usual ("All outputs" is the first item).
+  var desktop = window.matchMedia("(hover: hover) and (min-width: 992px)");
+  document.querySelectorAll(".navbar .dropdown").forEach(function (dropdown) {
+    var toggle = dropdown.querySelector(".dropdown-toggle");
+    var firstItem = dropdown.querySelector(".dropdown-menu a.dropdown-item");
+    if (!toggle || !firstItem) return;
+    toggle.addEventListener("click", function (event) {
+      if (desktop.matches) {
+        event.preventDefault();
+        event.stopPropagation();
+        window.location.href = firstItem.href;
+      }
+    }, true);
+  });
+});
+</script>

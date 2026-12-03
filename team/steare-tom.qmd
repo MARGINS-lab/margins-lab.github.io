@@ -1,0 +1,30 @@
+---
+title: "Tom Steare"
+subtitle: "Postdoctoral Research Fellow in Population Mental Health"
+description: "Short bio (1–2 sentences) shown on the About page."
+image: ../images/team/steare-tom.jpg   # replace this file with the headshot (same name)
+about:
+  template: trestles
+  image-shape: rounded
+  image-width: 14em
+  links:
+    - icon: building
+      text: UCL profile
+      href: https://profiles.ucl.ac.uk/66253-thomas-steare
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.co.uk/citations?hl=en&user=yfJLiasAAAAJ
+    # More options (remove the # at the start of each line to use one):
+    # - icon: globe
+    #   text: Website
+    #   href: https://...
+    # - icon: github
+    #   text: GitHub
+    #   href: https://github.com/...
+    # - text: Bluesky
+    #   href: https://bsky.app/profile/...
+---
+
+<!-- EDIT ME: longer bio. -->
+
+Tom is a Postdoctoral Research Fellow in Population Mental Health working on [Making the margins visible](../projects/making-the-margins-visible.qmd).

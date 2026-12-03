@@ -1,0 +1,9 @@
+---
+title: "News"
+listing:
+  contents: news/*.qmd
+  type: default
+  sort: "date desc"
+  fields: [date, title, description]
+  date-format: "D MMMM YYYY"
+---
