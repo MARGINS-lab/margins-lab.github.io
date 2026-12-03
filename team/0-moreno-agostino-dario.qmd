@@ -1,6 +1,6 @@
 ---
 title: "Darío Moreno-Agostino"
-subtitle: "Principal Research Fellow · Lab lead"
+subtitle: "Principal Research Fellow · **Lab lead**"
 description: "Leads a research programme on social and structural inequalities in population mental health."
 image: ../images/team/moreno-agostino-dario.jpg   # replace this file with your headshot (same name)
 about:
