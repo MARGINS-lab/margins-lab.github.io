@@ -2,11 +2,11 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.25">
+<meta name="generator" content="quarto-1.7.32">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Short bio (1–2 sentences) shown on the About page.">
+<meta name="description" content="Researches the interaction between social media use and mental health in young people.">
 
 <title>Tom Metherell – MARGINS lab</title>
 <style>
@@ -34,14 +34,13 @@ ul.task-list li input[type="checkbox"] {
 <link href="../images/logo-mark.svg" rel="icon" type="image/svg+xml">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-3bc7baff62b9eb6a1863fdf44f5b4dda.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-7944f4a83de1610940a0490a57faecdd.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -81,8 +80,7 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
-    <img src="../images/logo-mark.svg" alt="MARGINS lab logo" class="navbar-logo light-content">
-    <img src="../images/logo-mark.svg" alt="MARGINS lab logo" class="navbar-logo dark-content">
+    <img src="../images/logo-mark.svg" alt="MARGINS lab logo" class="navbar-logo">
     </a>
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">margins</span>
@@ -169,11 +167,11 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Tom Metherell</h1>
-<p class="subtitle lead">Postdoctoral researcher</p>
+<p class="subtitle lead">Wellcome Trust Transition Fund Research Assistant</p>
 </div>
 <div>
   <div class="description">
-    Short bio (1–2 sentences) shown on the About page.
+    Researches the interaction between social media use and mental health in young people.
   </div>
 </div>
 <div class="quarto-title-meta">
@@ -192,11 +190,27 @@ ul.task-list li input[type="checkbox"] {
     <i class="bi bi-mortarboard"></i>
      <span class="about-link-text">Google Scholar</span>
   </a>
+  <a href="https://tommetherell.com" class="about-link" rel="" target="">
+    <i class="bi bi-globe"></i>
+     <span class="about-link-text">Website</span>
+  </a>
+  <a href="https://bsky.app/tommetherell.com" class="about-link" rel="" target="">
+    <i class="bi bi-bluesky"></i>
+     <span class="about-link-text">Bluesky</span>
+  </a>
+  <a href="https://www.linkedin.com/in/tom-metherell-2567301b7" class="about-link" rel="" target="">
+    <i class="bi bi-linkedin"></i>
+     <span class="about-link-text">LinkedIn</span>
+  </a>
+  <a href="mailto:t.metherell@ucl.ac.uk" class="about-link" rel="" target="">
+    <i class="bi bi-envelope"></i>
+     <span class="about-link-text">Email</span>
+  </a>
 </div>
   </div>
   <div class="about-contents"><main class="content" id="quarto-document-content">
 <!-- EDIT ME: longer bio, e.g. current research. -->
-<p>Tom is a postdoctoral researcher. He completed his PhD under the supervision of George Ploubidis and Darío Moreno-Agostino, with a thesis titled <em>Teens, screens, and prediction machines</em>.</p>
+<p>Tom is a postdoctoral researcher. He completed his PhD under the supervision of George Ploubidis and Darío Moreno Agostino at the <a href="https://cls.ucl.ac.uk/">Centre for Longitudinal Studies</a>. His thesis focused on methodological developments in investigating digital mental health in young people.</p>
 
 
 </main></div>
@@ -280,14 +294,13 @@ document.addEventListener("DOMContentLoaded", function () {
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-      const outerScaffold = trigger.parentElement.cloneNode(true);
-      const codeEl = outerScaffold.querySelector('code');
-      for (const childEl of codeEl.children) {
-        if (isCodeAnnotation(childEl)) {
-          childEl.remove();
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
         }
-      }
-      return codeEl.innerText;
+        return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
