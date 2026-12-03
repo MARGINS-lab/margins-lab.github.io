@@ -213,6 +213,10 @@ a:hover {
 }
 
 // ---------- Individual team member pages (icons and links) ----------
+.quarto-about-trestles .quarto-category {
+  display: none;
+}
+
 .about-entity .about-link {
   color: $margins-purple;
   border: 1px solid $margins-line;
