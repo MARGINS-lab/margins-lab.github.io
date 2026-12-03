@@ -50,3 +50,6 @@ format:
     toc: false
     link-external-newwindow: true   # links to other websites open in a new tab
     include-after-body: _includes/site-scripts.html   # hover menu + external links in new tabs
+
+execute:
+  freeze: auto
