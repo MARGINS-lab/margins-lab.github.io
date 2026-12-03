@@ -158,6 +158,10 @@ a:hover {
   border-top: 4px solid $margins-purple;
   transition: border-color 0.15s ease, transform 0.15s ease;
 }
+#listing-projects .g-col-1[data-categories~="featured"] .quarto-grid-item.card {
+  background: $margins-purple;
+  border-top: 4px solid #fff;
+}
 .quarto-grid-item.card:hover {
   border-top-color: $margins-yellow;
   transform: translateY(-2px);
@@ -167,6 +171,9 @@ a:hover {
 }
 .quarto-grid-item .card-subtitle {
   color: $margins-purple;
+}
+#listing-projects .g-col-1[data-categories~="featured"] .quarto-grid-item .card-subtitle {
+  color: #fff;
 }
 
 // Project cards: show the whole logo/image (no cropping) on a white panel
