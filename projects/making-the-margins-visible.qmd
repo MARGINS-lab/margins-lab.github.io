@@ -30,7 +30,7 @@ The project is shaped by a Young People's Advisory Group (YPAG). Add a descripti
 
 ## Team
 
-- [Darío Moreno-Agostino](../team/moreno-agostino-dario.qmd) (Principal Investigator)
+- [Darío Moreno-Agostino](../team/0-moreno-agostino-dario.qmd) (Principal Investigator)
 - [Tom Steare](../team/steare-tom.qmd)
 
 ## Outputs
