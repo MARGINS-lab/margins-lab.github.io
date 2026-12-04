@@ -23,9 +23,9 @@ about:
     # More options (remove the # at the start of each line to use one):
     # - text: Bluesky
     #   href: https://bsky.app/profile/...
-     - icon: linkedin
-       text: LinkedIn
-       href: https://www.linkedin.com/in/katie-thompson-79a60b390/
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/katie-thompson-79a60b390/
 ---
 
 <!-- EDIT ME: longer bio. -->
