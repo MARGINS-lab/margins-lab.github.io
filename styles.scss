@@ -116,6 +116,73 @@ body {
   .wm-lab { font-size: 2.05rem; }
 }
 
+// ---------- Home page layout: team photo on the left, everything else on the right ----------
+.home-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 3rem;
+  align-items: start;
+  margin-top: 1.5rem;
+}
+.home-photo {
+  position: sticky;           // the photo stays in view while scrolling the news
+  top: 6rem;
+}
+.home-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 8px;
+  border-bottom: 5px solid $margins-yellow;
+}
+.home-photo figure,
+.home-photo p {
+  margin: 0;
+}
+.home-main .hero {
+  justify-content: flex-start;
+  margin-top: 0;
+}
+.home-main .tagline {
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+.home-main h2:first-of-type {
+  margin-top: 2.5rem;
+}
+@media (max-width: 991px) {
+  // Phones and tablets: logo and text first, photo underneath
+  .home-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .home-photo { display: none; }               // the side photo is replaced by the copy below the buttons
+  .home-main .hero { justify-content: center; }
+  .home-main .tagline { text-align: center; }
+}
+
+// Copy of the team photo shown between the buttons and the news on phones and tablets
+.home-photo-phone { display: none; }
+@media (max-width: 991px) {
+  .home-photo-phone { display: block; margin-top: 1.5rem; }
+  .home-photo-phone img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+    border-bottom: 5px solid $margins-yellow;
+  }
+  .home-photo-phone figure, .home-photo-phone p { margin: 0; }
+}
+
+// Phones: lighter on text
+@media (max-width: 576px) {
+  #listing-latest-news .listing-description { display: none; }   // news: titles and dates only
+  #listing-latest-news .quarto-post:nth-child(n+3) { display: none; }  // at most 2 news items
+  .home-main .tagline { font-size: 1.05rem; }
+  .home-main .btn { display: block; width: 100%; margin: 0.4rem 0; }  // full-width buttons, easy to tap
+}
+
 // ---------- Headings ----------
 .quarto-title .subtitle {
   color: $margins-purple;

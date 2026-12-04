@@ -22,7 +22,7 @@
   details: "389, 118830"
   date: 2026-01-01
   type: article
-  project: "Making the margins visible"
+  project: ["Making the margins visible", "CSMH Data Hub"]
   path: https://doi.org/10.1016/j.socscimed.2025.118830
 
 - title: "Loneliness and desire for thinness explain sex differences in adolescent internalizing problems"

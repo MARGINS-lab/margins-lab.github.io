@@ -1,8 +1,8 @@
 ---
 title: "CSMH Data Hub"
-subtitle: "Funder to be added"
-image: ../images/projects/csmh-data-hub.png   # replace this file with the project logo/image (same name)
-description: "Short summary of the project (1–2 sentences) shown on the Projects page."
+subtitle: "Funded by the ESRC"
+image: ../images/projects/csmh-data-hub.png
+description: "The CSMH Data Hub focuses on using of existing data sources (including administrative and linked data) and cutting-edge statistical approaches to research on social inequalities in mental health."
 listing:
   id: project-outputs
   contents: ../publications.yml
@@ -14,18 +14,14 @@ listing:
 
 [Centre for Society and Mental Health →](https://www.kcl.ac.uk/csmh){.btn .btn-outline-primary}
 
-<!-- EDIT ME: replace the placeholders below. When the Data Hub has its own web page, update the link above. -->
+## About the Data Hub
 
-The Data Hub is part of the Centre for Society and Mental Health at King's College London. It doesn't have its own web page yet, so the link above goes to the Centre's main page.
-
-## About the project
-
-Project description goes here.
+Part of the Centre for Society and Mental Health at King's College London, the Data Hub is co-led by Prof Jayati Das-Munshi (King's College London), Prof George Ploubidis (University College London), and [Darío Moreno-Agostino](../team/moreno-agostino-dario.qmd). It focuses on maximising the use of existing data sources (including administrative and linked data) and the application of cutting-edge statistical approaches in data analysis aligned with CSMH programmes of research on younger generations, marginalised communities, and work and welfare. To learn more about the ESRC Centre for Society and Mental Health, click on the link above.
 
 ## Team
 
 - [Laura Havers](../team/havers-laura.qmd)
-- Add other team members
+- [Darío Moreno-Agostino](../team/moreno-agostino-dario.qmd) (Data Hub co-lead)
 
 ## Outputs
 
@@ -34,4 +30,4 @@ Project description goes here.
 
 ## Funding
 
-Add funder, grant reference and dates.
+Funded by the UKRI Economic and Social Research Council (ESRC) [ES/S012567/1; UKRI861].
