@@ -1,7 +1,7 @@
 ---
 title: "Tom Metherell"
-subtitle: "Postdoctoral researcher"
-description: "Short bio (1–2 sentences) shown on the About page."
+subtitle: "Wellcome Trust Transition Fund Research Assistant"
+description: "Researches the interaction between social media use and mental health in young people."
 image: ../images/team/metherell-tom.jpg   # replace this file with the headshot (same name)
 about:
   template: trestles
@@ -17,14 +17,20 @@ about:
     - icon: mortarboard
       text: Google Scholar
       href: https://scholar.google.co.uk/citations?hl=en&user=jDp0ehkAAAAJ
-    # More options (remove the # at the start of each line to use one):
-    # - icon: globe
-    #   text: Website
-    #   href: https://...
-    # - text: Bluesky
-    #   href: https://bsky.app/profile/...
+    - icon: globe
+      text: Website
+      href: https://tommetherell.com
+    - icon: bluesky
+      text: Bluesky
+      href: https://bsky.app/profile/tommetherell.com
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com/in/tom-metherell-2567301b7
+    - icon: envelope
+      text: Email
+      href: mailto:t.metherell@ucl.ac.uk
 ---
 
 <!-- EDIT ME: longer bio, e.g. current research. -->
 
-Tom is a postdoctoral researcher. He completed his PhD under the supervision of George Ploubidis and Darío Moreno-Agostino, with a thesis titled *Teens, screens, and prediction machines*.
+Tom is a postdoctoral researcher. He completed his PhD under the supervision of George Ploubidis and Darío Moreno Agostino at the [Centre for Longitudinal Studies](https://cls.ucl.ac.uk/). His thesis focused on methodological developments in investigating digital mental health in young people.
