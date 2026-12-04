@@ -1,32 +1,5 @@
 [
   {
-    "listing": "/projects.html",
-    "items": [
-      "/projects/making-the-margins-visible.html",
-      "/projects/bridging-divides-2.html",
-      "/projects/csmh-data-hub.html"
-    ]
-  },
-  {
-    "listing": "/projects/csmh-data-hub.html",
-    "items": []
-  },
-  {
-    "listing": "/outputs.html",
-    "items": []
-  },
-  {
-    "listing": "/about.html",
-    "items": [
-      "/team/havers-laura.html",
-      "/team/metherell-tom.html",
-      "/team/moreno-agostino-dario.html",
-      "/team/schlief-merle.html",
-      "/team/steare-tom.html",
-      "/team/thompson-katie.html"
-    ]
-  },
-  {
     "listing": "/index.html",
     "items": [
       "/news/2026-12-03-website-launch.html",
@@ -45,7 +18,34 @@
     "items": []
   },
   {
+    "listing": "/outputs.html",
+    "items": []
+  },
+  {
     "listing": "/projects/making-the-margins-visible.html",
     "items": []
+  },
+  {
+    "listing": "/projects/csmh-data-hub.html",
+    "items": []
+  },
+  {
+    "listing": "/projects.html",
+    "items": [
+      "/projects/making-the-margins-visible.html",
+      "/projects/bridging-divides-2.html",
+      "/projects/csmh-data-hub.html"
+    ]
+  },
+  {
+    "listing": "/about.html",
+    "items": [
+      "/team/havers-laura.html",
+      "/team/metherell-tom.html",
+      "/team/moreno-agostino-dario.html",
+      "/team/schlief-merle.html",
+      "/team/steare-tom.html",
+      "/team/thompson-katie.html"
+    ]
   }
 ]
