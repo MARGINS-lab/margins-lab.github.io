@@ -1,8 +1,8 @@
 ---
 title: "Making the margins visible"
 subtitle: "Funded by Wellcome"
-image: ../images/projects/making-the-margins-visible.png   # replace this file with the project logo/image (same name)
-description: "Short summary of the project (1–2 sentences) shown on the Projects page."
+image: ../images/projects/making-the-margins-visible.png
+description: "Using data from multiple existing sources, this project aims to address gaps in understanding of young people’s mental health by using an intersectional framework to study inequalities."
 listing:
   id: project-outputs
   contents: ../publications.yml
@@ -14,19 +14,15 @@ listing:
 
 [Project page at the UCL Centre for Longitudinal Studies →](https://cls.ucl.ac.uk/cls_research/making-the-margins-visible/){.btn .btn-outline-primary}
 
-<!-- EDIT ME: replace the placeholders below. -->
-
 ## About the project
 
-Project description goes here: the problem, what you're doing and why it matters.
+Young people’s mental health is shaped by multiple systems of oppression – such as sexism, racism, heterosexism, classism, and the material effects of economic deprivation – that interact in complex ways. Most research treats these factors separately, leaving gaps in understanding the needs of the young population, particularly those who are multiply marginalised. This project aims to address those gaps by using an intersectional framework to study inequalities that occur at specific combinations of multiple social identities and positions.
+
+This project is led by [Darío Moreno-Agostino](../team/moreno-agostino-dario.qmd) and shaped by academic experts across multiple academic institutions including UCL, King’s College London, and University of Oregon. It is also shaped by the involvement of a Young People Advisory Group (YPAG) comprising young people from diverse intersectional positions with lived experience of mental ill health and/or social discrimination. Also advising are representatives from non-academic organisations committed to health and mental health equity.
 
 ## Young People's Advisory Group
 
-<!-- To use a real photo, replace images/projects/ypag.jpg with your photo, keeping the same file name. -->
-
-![The project's Young People's Advisory Group](../images/projects/ypag.jpg){fig-alt="Members of the Young People's Advisory Group"}
-
-The project is shaped by a Young People's Advisory Group (YPAG). Add a description of their role here.
+![Some of the members of the project's fantastic Young People's Advisory Group](../images/projects/ypag.jpg){fig-alt="Some members of the Young People's Advisory Group"}
 
 ## Team
 
@@ -40,4 +36,4 @@ The project is shaped by a Young People's Advisory Group (YPAG). Add a descripti
 
 ## Funding
 
-Add funder, grant reference and dates.
+Funded by the Wellcome Trust [[304283/Z/23/Z](https://wellcome.org/research-funding/funding-portfolio/funded-grants/making-margins-visible-quantifying-intersectional)].

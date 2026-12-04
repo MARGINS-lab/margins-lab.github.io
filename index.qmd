@@ -10,6 +10,14 @@ listing:
   date-format: "D MMMM YYYY"
 ---
 
+::::: {.home-grid .column-page}
+
+:::: {.home-photo}
+![](images/home-photo.jpg){fig-alt="The MARGINS lab team"}
+::::
+
+:::: {.home-main}
+
 ```{=html}
 <div class="hero">
   <svg class="hero-mark" viewBox="0 0 200 200" role="img" aria-label="MARGINS lab logo">
@@ -25,14 +33,14 @@ listing:
 <p class="tagline">Making inequalities in population mental health visible</p>
 ```
 
-<!-- EDIT ME: replace this paragraph with a short presentation of the group (3–5 sentences). -->
-
-We are a research group at the [UCL Centre for Longitudinal Studies](https://cls.ucl.ac.uk). We study how social and structural inequalities shape population mental health, using existing data from large studies such as the Millennium Cohort Study and Understanding Society.
-
-Our name reflects two sides of our work: looking at the margins, where intersecting inequalities are often hidden, and the statistical methods that can marginalise these groups in research.
+We are a research group mostly (but not only!) at the [UCL Centre for Longitudinal Studies](https://cls.ucl.ac.uk). We study how social and structural inequalities shape population mental health, using existing data from large population studies, many of them longitudinal, such as the Millennium Cohort Study and Understanding Society.
 
 [Meet the team →](about.qmd){.btn .btn-outline-primary}
 [Our projects →](projects.qmd){.btn .btn-outline-primary}
+
+::: {.home-photo-phone}
+![](images/home-photo.jpg){fig-alt="The MARGINS lab team"}
+:::
 
 ## Latest news
 
@@ -40,3 +48,7 @@ Our name reflects two sides of our work: looking at the margins, where intersect
 :::
 
 [See all news →](news.qmd)
+
+::::
+
+:::::

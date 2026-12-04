@@ -2,7 +2,7 @@
 title: "Tom Metherell"
 subtitle: "Wellcome Trust Transition Fund Research Assistant"
 description: "Researches the interaction between social media use and mental health in young people."
-image: ../images/team/metherell-tom.jpg   # replace this file with the headshot (same name)
+image: ../images/team/metherell-tom.jpg
 about:
   template: trestles
   image-shape: rounded
@@ -20,8 +20,7 @@ about:
     - icon: globe
       text: Website
       href: https://tommetherell.com
-    - icon: bluesky
-      text: Bluesky
+    - text: Bluesky
       href: https://bsky.app/profile/tommetherell.com
     - icon: linkedin
       text: LinkedIn
@@ -30,7 +29,5 @@ about:
       text: Email
       href: mailto:t.metherell@ucl.ac.uk
 ---
-
-<!-- EDIT ME: longer bio, e.g. current research. -->
 
 Tom is a postdoctoral researcher. He completed his PhD under the supervision of George Ploubidis and Darío Moreno Agostino at the [Centre for Longitudinal Studies](https://cls.ucl.ac.uk/). His thesis focused on methodological developments in investigating digital mental health in young people.

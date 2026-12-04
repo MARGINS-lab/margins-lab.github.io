@@ -11,11 +11,7 @@ listing:
   fields: [image, title, subtitle, description]
 ---
 
-<!-- To use a real photo, replace images/group-photo.jpg with your photo, keeping the same file name. -->
-
 ![](images/group-photo.jpg){.group-photo fig-alt="The MARGINS lab team"}
-
-<!-- EDIT ME: a couple of sentences about the group: who you are, how you work. -->
 
 We are an interdisciplinary team working on social and structural inequalities in population mental health. Click on a team member to read more about them.
 

@@ -1,8 +1,8 @@
 ---
 title: "Tom Steare"
-subtitle: "Postdoctoral Research Fellow in Population Mental Health"
+subtitle: "Research Fellow in Population Mental Health"
 description: "Short bio (1–2 sentences) shown on the About page."
-image: ../images/team/steare-tom.jpg   # replace this file with the headshot (same name)
+image: ../images/team/steare-tom.jpg
 about:
   template: trestles
   image-shape: rounded
@@ -27,4 +27,4 @@ about:
 
 <!-- EDIT ME: longer bio. -->
 
-Tom is a Postdoctoral Research Fellow in Population Mental Health working on [Making the margins visible](../projects/making-the-margins-visible.qmd).
+Tom is a Research Fellow in Population Mental Health working on [Making the margins visible](../projects/making-the-margins-visible.qmd).
