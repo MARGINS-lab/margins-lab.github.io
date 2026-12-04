@@ -31,3 +31,5 @@ about:
 <!-- EDIT ME: longer bio. -->
 
 Katie (she/her) is a Research Fellow in Population Mental Health at the UCL Centre for Longitudinal Studies. She leads part of the [Bridging Divides 2](../projects/bridging-divides-2.qmd) that uses existing UK-based longitudinal population studies to understand the mechanisms underlying gender gaps in youth mental health. Her work intersects psychology, sociology, epidemiology, statistics, and genetics to enhance the understanding of mental health problems across the life course. Katie has extensive experience in innovative longitudinal methods, and her work is currently focused on using causal inference approaches to estimate how to mitigate social disparities in mental health problems. 
+
+[Click here for Katie's full CV](https://knthompson26.github.io/cv.pdf)
