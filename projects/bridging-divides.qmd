@@ -1,14 +1,14 @@
 ---
-title: "Bridging Divides 2"
+title: "Bridging Divides"
 subtitle: "Funded by Wellcome"
 image: ../images/projects/bridging-divides-2.png
-description: "The UCL workstream of Bridging Divides focuses on the use of existing data from large longitudinal population studies to make causal inferences about the mechanisms underlying gender disparities in mental health."
+description: "The UCL workstream of Bridging Divides uses existing data from longitudinal population studies to make causal inferences about the mechanisms underlying gender disparities in youth mental health."
 listing:
   id: project-outputs
   contents: ../publications.yml
   template: ../_includes/publications.ejs
   include:
-    project: "Bridging Divides 2"     # outputs in publications.yml tagged with this project
+    project: "Bridging Divides"     # outputs in publications.yml tagged with this project
   sort: "date desc"
 ---
 
@@ -29,5 +29,7 @@ Bridging Divides is an international, interdisciplinary research project led by 
 :::
 
 ## Funding
+
+![](../images/projects/wellcome.webp){.funder-logo fig-alt="Wellcome logo"}
 
 Funded by the Wellcome Trust [[309118/Z/24/Z](https://wellcome.org/research-funding/funding-portfolio/funded-grants/working-young-people-transform-understanding-how)].

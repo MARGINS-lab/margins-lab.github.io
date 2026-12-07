@@ -6,7 +6,7 @@
   journal: "medRxiv"
   date: 2026-10-21
   type: preprint
-  project: "Making the margins visible"
+  project: "Making the Margins Visible"
   path: https://doi.org/10.64898/2026.10.19.26365893
   
 - title: "Characterising the longitudinal relationship between social media use and psychiatric diagnoses in secondary care in adolescents in England"
@@ -22,7 +22,7 @@
   details: "389, 118830"
   date: 2026-01-01
   type: article
-  project: ["Making the margins visible", "CSMH Data Hub"]
+  project: ["Making the Margins Visible", "CSMH Data Hub"]
   path: https://doi.org/10.1016/j.socscimed.2025.118830
 
 - title: "Loneliness and desire for thinness explain sex differences in adolescent internalizing problems"
@@ -31,7 +31,7 @@
   details: "10(11), 2305–2316"
   date: 2026-09-15
   type: article
-  project: "Bridging Divides 2"
+  project: "Bridging Divides"
   path: https://doi.org/10.1038/s41562-026-02578-2
 
 - title: "Children’s social connections, internet usage and mental health during the COVID-19 pandemic in the Global South: evidence from Disrupting Harm"
@@ -104,52 +104,60 @@
   date: 2023-01-24
   type: article
   path: https://doi.org/10.1007/s00127-023-02424-0
-# ---- Protocols and pre-registrations ----
+  
+  
+# ---- Preregistrations ----
 
 - title: "Intersectional inequalities in psychological distress in adolescents: Integrative Data Analysis of five UK Population-based Studies"
   authors: "Steare T, Evans CR, Ploubidis GB, Das-Munshi J, Gohil A, Corrodus J, Fisher HL, Havers L, Becares L, Geurgas R, Patalay P, Moreno-Agostino D"
   journal: "OSF Registries"
-  details: "Secondary data preregistration"
+  details: "Preregistration"
   date: 2026-06-15
-  type: protocol
-  project: "Making the margins visible"
+  type: preregistration
+  project: "Making the Margins Visible"
   path: https://doi.org/10.17605/OSF.IO/CB3YM
 
+- title: "Inequalities in mental health among adolescents in the North of England: A mixed methods and intersectional approach using MAIHDA"
+  authors: "Tinner L, Moreno-Agostino D"
+  journal: "OSF Registries"
+  details: "Preregistration"
+  date: 2026-04-27
+  type: preregistration
+  project: "Making the Margins Visible"
+  path: https://doi.org/10.17605/OSF.IO/5P6DR
+  
 - title: "Intersectional inequalities in youth mental health measurement and outcomes: evidence from age 23 sweep of the Millennium Cohort Study, a nationally representative UK birth cohort"
   authors: "Moreno-Agostino D, Evans CR, Steare T, Fitzsimons E, Ploubidis GB, Phoenix A, Nawaz Y, Pant H, Fisher HL, Patalay P"
   journal: "OSF Registries"
-  details: "Secondary data preregistration"
+  details: "Preregistration"
   date: 2026-02-11
-  type: protocol
-  project: "Making the margins visible"
+  type: preregistration
+  project: "Making the Margins Visible"
   path: https://doi.org/10.17605/OSF.IO/U89GR
-
-# EDIT ME: https://osf.io/5p6dr isn't public yet (it may be embargoed). When it is, copy the entry above,
-# fill in its title, authors and date, and set path: https://doi.org/10.17605/OSF.IO/5P6DR
 
 - title: "An intersectional analysis of consent to administrative health record linkage among young people in England: findings from the Millennium Cohort Study, Next Steps, and Understanding Society"
   authors: "Havers L, Das-Munshi J, Steare T, Ploubidis GB, Moreno-Agostino D"
   journal: "OSF Registries"
-  details: "Secondary data preregistration"
+  details: "Preregistration"
   date: 2026-07-13
-  type: protocol
-  project: ["Making the margins visible", "CSMH Data Hub"]
+  type: preregistration
+  project: ["Making the Margins Visible", "CSMH Data Hub"]
   path: https://doi.org/10.17605/OSF.IO/YN3RK
 
 - title: "Mental health service use in young people and its relationship with social media use"
   authors: "Metherell TE, Fassi L, Rashid R, Thornton H, Hayes J, Ploubidis GB, Moreno-Agostino D"
   journal: "OSF Registries"
-  details: "Secondary data preregistration"
+  details: "Preregistration"
   date: 2024-08-19
-  type: protocol
+  type: preregistration
   path: https://doi.org/10.17605/OSF.IO/9CQVW
 
 - title: "Associations between early life mental health indicators and sleep in adulthood"
   authors: "Metherell TE, Ploubidis GB, Moreno-Agostino D"
   journal: "OSF Registries"
-  details: "Secondary data preregistration"
+  details: "Preregistration"
   date: 2023-02-20
-  type: protocol
+  type: preregistration
   path: https://doi.org/10.17605/OSF.IO/TF6Y3
 
 - title: "The impact of sexual harassment on mental health problems during late adolescence: an Australian population-based longitudinal study"
@@ -157,5 +165,17 @@
   journal: "OSF Registries"
   details: "Preregistration"
   date: 2023-10-04
-  type: protocol
+  type: preregistration
   path: https://doi.org/10.17605/OSF.IO/42XNM
+
+
+# ---- Blogs, media, and talks ----
+
+- title: "Acknowledging intersectional complexity in both measurement and outcomes in youth mental health"
+  authors: "Moreno-Agostino D"                  # speakers or creators; lab members are bolded automatically
+  journal: "YouTube"                            # or the channel or event name, e.g. "CLS YouTube channel"
+  details: "Video"                              # optional, e.g. "Video, 12 min" or "Webinar recording"
+  date: 2026-10-22                              # date it was posted
+  type: media
+  project: "Making the Margins Visible"
+  path: https://www.youtube.com/watch?v=bJ1LuFf0OSc

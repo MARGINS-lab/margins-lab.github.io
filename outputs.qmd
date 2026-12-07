@@ -16,11 +16,11 @@ listing:
     include:
       type: preprint
     sort: "date desc"
-  - id: pubs-protocols
+  - id: pubs-preregistrations
     contents: publications.yml
     template: _includes/publications.ejs
     include:
-      type: protocol
+      type: preregistration
     sort: "date desc"
   - id: pubs-reports
     contents: publications.yml
@@ -38,7 +38,7 @@ listing:
 
 <!--
 All outputs live in publications.yml. Each entry has a 'type' that decides which section it appears in:
-  article = peer-reviewed article, preprint, protocol, report, media.
+  article = peer-reviewed article, preprint, preregistration, report, media.
 Add 'project:' to tag an output with a project: it then also appears on that project's page.
 The headings below have fixed IDs in {#...} that the Outputs menu links to; keep them if you rename a heading.
 -->
@@ -55,11 +55,11 @@ Names of lab members are shown in **bold**. Outputs linked to one of our [projec
 ::: {#pubs-preprints}
 :::
 
-## Protocols and pre-registrations {#protocols}
+## Preregistrations {#preregistrations}
 
-Study protocols and pre-registrations set out our plans before results are known, as part of our commitment to open science.
+Preregistrations set out our plans before results are known, as part of our commitment to open science.
 
-::: {#pubs-protocols}
+::: {#pubs-preregistrations}
 :::
 
 ## Reports and policy briefs {#reports}

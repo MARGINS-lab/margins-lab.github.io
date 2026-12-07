@@ -116,6 +116,13 @@ body {
   .wm-lab { font-size: 2.05rem; }
 }
 
+// Funder logos at the end of project pages
+.funder-logo {
+  max-height: 80px;
+  width: auto;
+  margin: 0.5rem 1.5rem 0.5rem 0;
+}
+
 // ---------- Home page layout: team photo on the left, everything else on the right ----------
 .home-grid {
   display: grid;

@@ -5,7 +5,7 @@ listing:
   # The order of the cards is the order of this list. To add a project, add its file here.
   contents:
     - projects/making-the-margins-visible.qmd
-    - projects/bridging-divides-2.qmd
+    - projects/bridging-divides.qmd
     - projects/csmh-data-hub.qmd
   sort: false
   type: grid

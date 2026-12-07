@@ -30,4 +30,6 @@ Part of the Centre for Society and Mental Health at King's College London, the D
 
 ## Funding
 
+![](../images/projects/esrc.png){.funder-logo fig-alt="UKRI Economic and Social Research Council logo"}
+
 Funded by the UKRI Economic and Social Research Council (ESRC) [ES/S012567/1; UKRI861].

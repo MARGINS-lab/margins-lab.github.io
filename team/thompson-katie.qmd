@@ -1,7 +1,7 @@
 ---
 title: "Katie Thompson"
 subtitle: "Research Fellow in Population Mental Health"
-description: "Researching gender inequalities in youth mental health as part of the Bridging Divides team"
+description: "Researching gender inequalities in youth mental health as part of the Bridging Divides team."
 image: ../images/team/thompson-katie.jpeg
 about:
   template: trestles
@@ -25,6 +25,6 @@ about:
       href: https://www.linkedin.com/in/katie-thompson-79a60b390/
 ---
 
-Katie (she/her) is a Research Fellow in Population Mental Health at the UCL Centre for Longitudinal Studies. She leads part of the [Bridging Divides 2](../projects/bridging-divides-2.qmd) that uses existing UK-based longitudinal population studies to understand the mechanisms underlying gender gaps in youth mental health. Her work intersects psychology, sociology, epidemiology, statistics, and genetics to enhance the understanding of mental health problems across the life course. Katie has extensive experience in innovative longitudinal methods, and her work is currently focused on using causal inference approaches to estimate how to mitigate social disparities in mental health problems. 
+Katie (she/her) is a Research Fellow in Population Mental Health at the UCL Centre for Longitudinal Studies. She leads part of the [Bridging Divides](../projects/bridging-divides.qmd) that uses existing UK-based longitudinal population studies to understand the mechanisms underlying gender gaps in youth mental health. Her work intersects psychology, sociology, epidemiology, statistics, and genetics to enhance the understanding of mental health problems across the life course. Katie has extensive experience in innovative longitudinal methods, and her work is currently focused on using causal inference approaches to estimate how to mitigate social disparities in mental health problems. 
 
 [Click here for Katie's full CV](https://knthompson26.github.io/cv.pdf)

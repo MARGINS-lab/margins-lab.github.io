@@ -27,8 +27,8 @@ website:
             text: Peer-reviewed articles
           - href: outputs.qmd#preprints
             text: Preprints
-          - href: outputs.qmd#protocols
-            text: Protocols and pre-registrations
+          - href: outputs.qmd#preregistrations
+            text: Preregistrations
           - href: outputs.qmd#reports
             text: Reports and policy briefs
           - href: outputs.qmd#media

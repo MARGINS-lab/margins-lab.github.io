@@ -23,4 +23,4 @@ about:
 
 Darío (he/him) is a Principal Research Fellow in Population Mental Health at the UCL Centre for Longitudinal Studies, where he leads a research programme on social and structural inequalities in population mental health.
 
-He is the lead of [Making the margins visible](../projects/making-the-margins-visible.qmd), the UCL Work Package Lead of [Bridging Divides 2](../projects/bridging-divides-2.qmd), and part of the leadership team for the [ESRC Centre for Society and Mental Health (CSMH)](../projects/csmh-data-hub.qmd) at King's College London.
+He is the lead of [Making the Margins Visible](../projects/making-the-margins-visible.qmd), the UCL Work Package Lead of [Bridging Divides](../projects/bridging-divides.qmd), and part of the leadership team for the [ESRC Centre for Society and Mental Health (CSMH)](../projects/csmh-data-hub.qmd) at King's College London.

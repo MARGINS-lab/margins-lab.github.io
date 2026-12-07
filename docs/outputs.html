@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,10 +45,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-b0dfe0b44e339b37c978cc9803deeb81.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-5e7141bea03a963f17df92aae5089108.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -132,7 +135,7 @@ ul.task-list li input[type="checkbox"] {
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-pubs-protocols .list');
+    const listingTargetEl = window.document.querySelector('#listing-pubs-preregistrations .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
@@ -145,7 +148,7 @@ ul.task-list li input[type="checkbox"] {
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-pubs-protocols'] = new List('listing-pubs-protocols', options);
+    window['quarto-listings']['listing-pubs-preregistrations'] = new List('listing-pubs-preregistrations', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -195,9 +198,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: [{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-title','listing-authors','listing-journal','listing-details','listing-date','listing-type','listing-project',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
       
-      searchColumns: [],
+      searchColumns: ["listing-title","listing-authors","listing-journal","listing-details","listing-date","listing-type","listing-project"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -216,7 +219,7 @@ ul.task-list li input[type="checkbox"] {
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -299,8 +302,8 @@ window.Quarto = {
  <span class="dropdown-text">Preprints</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./outputs.html#protocols">
- <span class="dropdown-text">Protocols and pre-registrations</span></a>
+    <a class="dropdown-item" href="./outputs.html#preregistrations">
+ <span class="dropdown-text">Preregistrations</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./outputs.html#reports">
@@ -341,7 +344,7 @@ window.Quarto = {
   <ul class="collapse">
   <li><a href="#peer-reviewed-articles" id="toc-peer-reviewed-articles" class="nav-link active" data-scroll-target="#peer-reviewed-articles">Peer-reviewed articles</a></li>
   <li><a href="#preprints" id="toc-preprints" class="nav-link" data-scroll-target="#preprints">Preprints</a></li>
-  <li><a href="#protocols" id="toc-protocols" class="nav-link" data-scroll-target="#protocols">Protocols and pre-registrations</a></li>
+  <li><a href="#preregistrations" id="toc-preregistrations" class="nav-link" data-scroll-target="#preregistrations">Preregistrations</a></li>
   <li><a href="#reports" id="toc-reports" class="nav-link" data-scroll-target="#reports">Reports and policy briefs</a></li>
   <li><a href="#media" id="toc-media" class="nav-link" data-scroll-target="#media">Blogs, media and talks</a></li>
   </ul>
@@ -371,7 +374,7 @@ window.Quarto = {
 
 <!--
 All outputs live in publications.yml. Each entry has a 'type' that decides which section it appears in:
-  article = peer-reviewed article, preprint, protocol, report, media.
+  article = peer-reviewed article, preprint, preregistration, report, media.
 Add 'project:' to tag an output with a project: it then also appears on that project's page.
 The headings below have fixed IDs in {#...} that the Outputs menu links to; keep them if you rename a heading.
 -->
@@ -389,7 +392,7 @@ The headings below have fixed IDs in {#...} that the Outputs menu links to; keep
       <em>Nature Human Behaviour</em>, 10(11), 2305–2316
       
       
-      <span class="pub-project">Bridging Divides 2</span>
+      <span class="pub-project">Bridging Divides</span>
     </div>
   </li>
 
@@ -455,7 +458,7 @@ The headings below have fixed IDs in {#...} that the Outputs menu links to; keep
       <em>Social Science &amp; Medicine</em>, 389, 118830
       
       
-      <span class="pub-project">Making the margins visible</span>
+      <span class="pub-project">Making the Margins Visible</span><span class="pub-project">CSMH Data Hub</span>
     </div>
   </li>
 
@@ -520,7 +523,18 @@ The headings below have fixed IDs in {#...} that the Outputs menu links to; keep
       <em>medRxiv</em>
       <span class="pub-type">Preprint</span>
       
-      <span class="pub-project">Making the margins visible</span>
+      <span class="pub-project">Making the Margins Visible</span>
+    </div>
+  </li>
+
+  <li class="pub-item" data-index="1" data-listing-date-sort="1751929200000">
+    <div class="pub-authors"><strong>Metherell TE</strong>, Fassi L, Rashid R, Thornton H, Hayes JF, Ploubidis GB, <strong>Moreno-Agostino D</strong> (2025).</div>
+    <a class="pub-title" href="https://doi.org/10.31234/osf.io/87cze_v1">Characterising the longitudinal relationship between social media use and psychiatric diagnoses in secondary care in adolescents in England</a>
+    <div class="pub-source">
+      <em>PsyArXiv</em>
+      <span class="pub-type">Preprint</span>
+      
+      
     </div>
   </li>
 
@@ -528,10 +542,10 @@ The headings below have fixed IDs in {#...} that the Outputs menu links to; keep
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 </section>
-<section id="protocols" class="level2">
-<h2 class="anchored" data-anchor-id="protocols">Protocols and pre-registrations</h2>
-<p>Study protocols and pre-registrations set out our plans before results are known, as part of our commitment to open science.</p>
-<div id="listing-pubs-protocols" class="quarto-listing quarto-listing-container-custom">
+<section id="preregistrations" class="level2">
+<h2 class="anchored" data-anchor-id="preregistrations">Preregistrations</h2>
+<p>Preregistrations set out our plans before results are known, as part of our commitment to open science.</p>
+<div id="listing-pubs-preregistrations" class="quarto-listing quarto-listing-container-custom">
 
 <ul class="pub-list list-unstyled">
 
@@ -539,10 +553,10 @@ The headings below have fixed IDs in {#...} that the Outputs menu links to; keep
     <div class="pub-authors"><strong>Havers L</strong>, Das-Munshi J, <strong>Steare T</strong>, Ploubidis GB, <strong>Moreno-Agostino D</strong> (2026).</div>
     <a class="pub-title" href="https://doi.org/10.17605/OSF.IO/YN3RK">An intersectional analysis of consent to administrative health record linkage among young people in England: findings from the Millennium Cohort Study, Next Steps, and Understanding Society</a>
     <div class="pub-source">
-      <em>OSF Registries</em>, Secondary data preregistration
-      <span class="pub-type">Protocol</span>
+      <em>OSF Registries</em>, Preregistration
       
-      <span class="pub-project">Making the margins visible</span><span class="pub-project">CSMH Data Hub</span>
+      
+      <span class="pub-project">Making the Margins Visible</span><span class="pub-project">CSMH Data Hub</span>
     </div>
   </li>
 
@@ -550,52 +564,63 @@ The headings below have fixed IDs in {#...} that the Outputs menu links to; keep
     <div class="pub-authors"><strong>Steare T</strong>, Evans CR, Ploubidis GB, Das-Munshi J, Gohil A, Corrodus J, Fisher HL, <strong>Havers L</strong>, Becares L, Geurgas R, Patalay P, <strong>Moreno-Agostino D</strong> (2026).</div>
     <a class="pub-title" href="https://doi.org/10.17605/OSF.IO/CB3YM">Intersectional inequalities in psychological distress in adolescents: Integrative Data Analysis of five UK Population-based Studies</a>
     <div class="pub-source">
-      <em>OSF Registries</em>, Secondary data preregistration
-      <span class="pub-type">Protocol</span>
+      <em>OSF Registries</em>, Preregistration
       
-      <span class="pub-project">Making the margins visible</span>
+      
+      <span class="pub-project">Making the Margins Visible</span>
     </div>
   </li>
 
-  <li class="pub-item" data-index="2" data-listing-date-sort="1770768000000">
+  <li class="pub-item" data-index="2" data-listing-date-sort="1777244400000">
+    <div class="pub-authors">Tinner L, <strong>Moreno-Agostino D</strong> (2026).</div>
+    <a class="pub-title" href="https://doi.org/10.17605/OSF.IO/5P6DR">Inequalities in mental health among adolescents in the North of England: A mixed methods and intersectional approach using MAIHDA</a>
+    <div class="pub-source">
+      <em>OSF Registries</em>, Preregistration
+      
+      
+      <span class="pub-project">Making the Margins Visible</span>
+    </div>
+  </li>
+
+  <li class="pub-item" data-index="3" data-listing-date-sort="1770768000000">
     <div class="pub-authors"><strong>Moreno-Agostino D</strong>, Evans CR, <strong>Steare T</strong>, Fitzsimons E, Ploubidis GB, Phoenix A, Nawaz Y, Pant H, Fisher HL, Patalay P (2026).</div>
     <a class="pub-title" href="https://doi.org/10.17605/OSF.IO/U89GR">Intersectional inequalities in youth mental health measurement and outcomes: evidence from age 23 sweep of the Millennium Cohort Study, a nationally representative UK birth cohort</a>
     <div class="pub-source">
-      <em>OSF Registries</em>, Secondary data preregistration
-      <span class="pub-type">Protocol</span>
+      <em>OSF Registries</em>, Preregistration
       
-      <span class="pub-project">Making the margins visible</span>
+      
+      <span class="pub-project">Making the Margins Visible</span>
     </div>
   </li>
 
-  <li class="pub-item" data-index="3" data-listing-date-sort="1724022000000">
+  <li class="pub-item" data-index="4" data-listing-date-sort="1724022000000">
     <div class="pub-authors"><strong>Metherell TE</strong>, Fassi L, Rashid R, Thornton H, Hayes J, Ploubidis GB, <strong>Moreno-Agostino D</strong> (2024).</div>
     <a class="pub-title" href="https://doi.org/10.17605/OSF.IO/9CQVW">Mental health service use in young people and its relationship with social media use</a>
     <div class="pub-source">
-      <em>OSF Registries</em>, Secondary data preregistration
-      <span class="pub-type">Protocol</span>
+      <em>OSF Registries</em>, Preregistration
+      
       
       
     </div>
   </li>
 
-  <li class="pub-item" data-index="4" data-listing-date-sort="1696374000000">
+  <li class="pub-item" data-index="5" data-listing-date-sort="1696374000000">
     <div class="pub-authors"><strong>Schlief M</strong>, Patalay P (2023).</div>
     <a class="pub-title" href="https://doi.org/10.17605/OSF.IO/42XNM">The impact of sexual harassment on mental health problems during late adolescence: an Australian population-based longitudinal study</a>
     <div class="pub-source">
       <em>OSF Registries</em>, Preregistration
-      <span class="pub-type">Protocol</span>
+      
       
       
     </div>
   </li>
 
-  <li class="pub-item" data-index="5" data-listing-date-sort="1676851200000">
+  <li class="pub-item" data-index="6" data-listing-date-sort="1676851200000">
     <div class="pub-authors"><strong>Metherell TE</strong>, Ploubidis GB, <strong>Moreno-Agostino D</strong> (2023).</div>
     <a class="pub-title" href="https://doi.org/10.17605/OSF.IO/TF6Y3">Associations between early life mental health indicators and sleep in adulthood</a>
     <div class="pub-source">
-      <em>OSF Registries</em>, Secondary data preregistration
-      <span class="pub-type">Protocol</span>
+      <em>OSF Registries</em>, Preregistration
+      
       
       
     </div>
@@ -621,9 +646,18 @@ The headings below have fixed IDs in {#...} that the Outputs menu links to; keep
 <h2 class="anchored" data-anchor-id="media">Blogs, media and talks</h2>
 <div id="listing-pubs-media" class="quarto-listing quarto-listing-container-custom">
 
-<p class="pub-empty">Coming soon.</p>
-
 <ul class="pub-list list-unstyled">
+
+  <li class="pub-item" data-index="0" data-listing-date-sort="1792623600000">
+    <div class="pub-authors"><strong>Moreno-Agostino D</strong> (2026).</div>
+    <a class="pub-title" href="https://www.youtube.com/watch?v=bJ1LuFf0OSc">Acknowledging intersectional complexity in both measurement and outcomes in youth mental health</a>
+    <div class="pub-source">
+      <em>YouTube</em>, Video
+      <span class="pub-type">Blog, media or talk</span>
+      
+      <span class="pub-project">Making the Margins Visible</span>
+    </div>
+  </li>
 
 </ul>
 <div class="listing-no-matching d-none">No matching items</div>
