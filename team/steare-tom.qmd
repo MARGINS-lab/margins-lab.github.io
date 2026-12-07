@@ -27,4 +27,4 @@ about:
 
 <!-- EDIT ME: longer bio. -->
 
-Tom is a Research Fellow in Population Mental Health working on [Making the margins visible](../projects/making-the-margins-visible.qmd).
+Tom is a Research Fellow in Population Mental Health working on [Making the Margins Visible](../projects/making-the-margins-visible.qmd).

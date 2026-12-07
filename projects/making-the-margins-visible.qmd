@@ -1,5 +1,5 @@
 ---
-title: "Making the margins visible"
+title: "Making the Margins Visible"
 subtitle: "Funded by Wellcome"
 image: ../images/projects/making-the-margins-visible.png
 description: "Using data from multiple existing sources, this project aims to address gaps in understanding of young people’s mental health by using an intersectional framework to study inequalities."
@@ -8,7 +8,7 @@ listing:
   contents: ../publications.yml
   template: ../_includes/publications.ejs
   include:
-    project: "Making the margins visible"     # outputs in publications.yml tagged with this project
+    project: "Making the Margins Visible"     # outputs in publications.yml tagged with this project
   sort: "date desc"
 ---
 
@@ -35,5 +35,7 @@ This project is led by [Darío Moreno-Agostino](../team/moreno-agostino-dario.qm
 :::
 
 ## Funding
+
+![](../images/projects/wellcome.webp){.funder-logo fig-alt="Wellcome logo"}
 
 Funded by the Wellcome Trust [[304283/Z/23/Z](https://wellcome.org/research-funding/funding-portfolio/funded-grants/making-margins-visible-quantifying-intersectional)].

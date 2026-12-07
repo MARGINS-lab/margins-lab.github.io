@@ -1,20 +1,14 @@
 [
   {
-    "listing": "/index.html",
+    "listing": "/projects.html",
     "items": [
-      "/news/2026-12-03-website-launch.html",
-      "/news/2026-11-01-example-news.html"
+      "/projects/making-the-margins-visible.html",
+      "/projects/bridging-divides.html",
+      "/projects/csmh-data-hub.html"
     ]
   },
   {
-    "listing": "/news.html",
-    "items": [
-      "/news/2026-12-03-website-launch.html",
-      "/news/2026-11-01-example-news.html"
-    ]
-  },
-  {
-    "listing": "/projects/bridging-divides-2.html",
+    "listing": "/projects/csmh-data-hub.html",
     "items": []
   },
   {
@@ -22,19 +16,9 @@
     "items": []
   },
   {
-    "listing": "/projects/making-the-margins-visible.html",
-    "items": []
-  },
-  {
-    "listing": "/projects/csmh-data-hub.html",
-    "items": []
-  },
-  {
-    "listing": "/projects.html",
+    "listing": "/index.html",
     "items": [
-      "/projects/making-the-margins-visible.html",
-      "/projects/bridging-divides-2.html",
-      "/projects/csmh-data-hub.html"
+      "/news/2026-12-03-website-launch.html"
     ]
   },
   {
@@ -47,5 +31,19 @@
       "/team/steare-tom.html",
       "/team/thompson-katie.html"
     ]
+  },
+  {
+    "listing": "/news.html",
+    "items": [
+      "/news/2026-12-03-website-launch.html"
+    ]
+  },
+  {
+    "listing": "/projects/bridging-divides.html",
+    "items": []
+  },
+  {
+    "listing": "/projects/making-the-margins-visible.html",
+    "items": []
   }
 ]
