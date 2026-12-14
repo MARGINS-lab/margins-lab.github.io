@@ -5,7 +5,7 @@
 const labMembers = ["Moreno-Agostino D", "Steare T", "Thompson K", "Havers L", "Schlief M", "Metherell TE"];
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const boldLab = s => labMembers.reduce((out, n) => out.split(esc(n)).join("<strong>" + esc(n) + "</strong>"), esc(s));
-const typeLabel = {preprint: "Preprint", protocol: "Protocol", report: "Report", media: "Blog, media or talk"};
+const typeLabel = {preprint: "Preprint", preregistration: "Preregistration", report: "Report", media: "Blog, media, or talk"};
 const year = d => { const m = String(d || "").match(/\d{4}/); return m ? m[0] : ""; };
 %>
 <% if (items.length === 0) { %>

@@ -2,7 +2,7 @@
 title: "Making the Margins Visible"
 subtitle: "Funded by Wellcome"
 image: ../images/projects/making-the-margins-visible.png
-description: "Using data from multiple existing sources, this project aims to address gaps in understanding of young people’s mental health by using an intersectional framework to study inequalities."
+description: "An intersectional study of inequalities in young people's mental health."
 listing:
   id: project-outputs
   contents: ../publications.yml
@@ -16,18 +16,44 @@ listing:
 
 ## About the project
 
-Young people’s mental health is shaped by multiple systems of oppression – such as sexism, racism, heterosexism, classism, and the material effects of economic deprivation – that interact in complex ways. Most research treats these factors separately, leaving gaps in understanding the needs of the young population, particularly those who are multiply marginalised. This project aims to address those gaps by using an intersectional framework to study inequalities that occur at specific combinations of multiple social identities and positions.
+Young people’s mental health is shaped by multiple systems of oppression – such as sexism, racism, heterosexism, classism, and the material effects of economic deprivation – that interact in complex ways. Most research treats these factors separately, leaving gaps in understanding the needs of the young population, particularly those who are multiply marginalised. This project aims to address those gaps by using an intersectional framework to quantitatively study inequalities that occur at specific combinations of multiple social identities and positions.
 
-This project is led by [Darío Moreno-Agostino](../team/moreno-agostino-dario.qmd) and shaped by academic experts across multiple academic institutions including UCL, King’s College London, and University of Oregon. It is also shaped by the involvement of a Young People Advisory Group (YPAG) comprising young people from diverse intersectional positions with lived experience of mental ill health and/or social discrimination. Also advising are representatives from non-academic organisations committed to health and mental health equity.
+This project is led by [Darío Moreno-Agostino](../team/moreno-agostino-dario.qmd), who co-leads its analytical work with [Thomas Steare](../team/steare-tom.qmd). It is shaped by academic experts across multiple academic institutions including UCL, King’s College London, and University of Oregon, and by a fantastic [Young People Advisory Group (YPAG)](#ypag). Representatives from non-academic organisations committed to health and mental health equity also advise the project.
 
-## Young People's Advisory Group
+## Young People Advisory Group (YPAG) {#ypag}
+
+The YPAG is a group of incredibly passionate young people from diverse intersectional positions with lived experience of mental ill health and/or social discrimination. We regularly meet to discuss and shape the project's aims and direction, make key analytical choices, interpret the findings, shape how we disseminate them, and much more. Some members of the YPAG choose to engage further with some of the project's activities and outputs, including directly contributing to the protocols, manuscripts, and reports, and delivering (amazing) conference presentations.
+
+YPAG members include, among others, Adriana Vacaru, Alex Adams, Amani Mahyoub, Hemlata, Jodayne Corrodus, and Tom Sharpe; and the YPAG involvement is facilitated by Evangelina Asiedu-Addo and Hanna Jones from McPin Foundation.
 
 ![Some of the members of the project's fantastic Young People's Advisory Group](../images/projects/ypag.jpg){fig-alt="Some members of the Young People's Advisory Group"}
 
 ## Team
 
-- [Darío Moreno-Agostino](../team/moreno-agostino-dario.qmd) (Principal Investigator)
-- [Tom Steare](../team/steare-tom.qmd)
+**Core team**
+
+- [**Darío Moreno-Agostino**](../team/moreno-agostino-dario.qmd), Principal Research Fellow in Population Mental Health, University College London
+- [**Thomas Steare**](../team/steare-tom.qmd), Postdoctoral Research Fellow in Population Mental Health, University College London
+
+**Public involvement and policy**
+
+- **Evangelina Asiedu-Addo**, Peer Researcher and Public Involvement Officer, McPin Foundation
+- **Hanna Jones**, Young People's Senior Peer Research Coordinator, McPin Foundation
+- **Gabriel Lawson**, Research Fellow, Policy Institute, King’s College London
+
+**Young People Advisory Group**
+
+- The project's [Young People Advisory Group](#ypag) shapes its aims, analyses, interpretation, and dissemination.
+
+**Academic collaborators**
+
+- **Laia Bécares**, Professor of Social Science and Health, Department of Global Health & Social Medicine, King’s College London
+- **Jayati Das-Munshi**, Professor of Social and Psychiatric Epidemiology, King's College London
+- **Clare R. Evans**, Associate Professor, Department of Sociology, University of Oregon
+- **Helen L. Fisher**, Professor of Developmental Psychopathology, Social Genetic and Developmental Psychiatry Centre, King’s College London
+- **Praveetha Patalay**, Professor of Population Health and Wellbeing, Centre for Longitudinal Studies and Unit for Lifelong Health and Ageing, University College London
+- **Ann Phoenix**, Professor of Psychosocial Studies, Thomas Coram Research Unit, University College London
+- **George Ploubidis**, Professor of Population Health and Statistics, and Director of the National Child Development Study and 1970 British Cohort Study, University College London
 
 ## Outputs
 

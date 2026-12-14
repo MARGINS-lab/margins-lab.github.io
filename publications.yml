@@ -1,6 +1,14 @@
 # MARGINS lab outputs. Each entry starts with '- title:'. Newest first is easiest to maintain,
 # but the website sorts by date automatically. See the README for what each field means.
 
+- title: "Inequalities in mental health among adolescents in the North of England: A mixed methods and intersectional approach using I-MAIHDA"
+  authors: "Tinner L, Leckie G, Evans C, Holman D, Bell A, Moreno-Agostino D"
+  journal: "medRxiv"
+  date: 2026-12-11
+  type: preprint
+  project: "Making the Margins Visible"
+  path: https://doi.org/10.64898/2026.12.10.26370138
+
 - title: "Intersectional inequalities in youth mental health measurement and outcomes: population-representative evidence from the UK Millennium Cohort Study"
   authors: "Moreno-Agostino D, Steare T, Evans CR, Fitzsimons E, Phoenix A, Ploubidis GB, Abid U, Nawaz Y, Pant H, Fisher HL, Patalay P"
   journal: "medRxiv"
@@ -179,3 +187,12 @@
   type: media
   project: "Making the Margins Visible"
   path: https://www.youtube.com/watch?v=bJ1LuFf0OSc
+  
+- title: "How mental health has changed in baby boomers and gen X across their entire adulthoods"
+  authors: "Moreno-Agostino D"
+  journal: "The Conversation"
+  details: "Article"
+  date: 2026-02-26
+  type: media
+  project: ["Making the Margins Visible", "CSMH Data Hub"]
+  path: https://theconversation.com/how-mental-health-has-changed-in-baby-boomers-and-gen-x-across-their-entire-adulthoods-273645

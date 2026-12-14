@@ -361,6 +361,7 @@ a:hover {
   color: $margins-muted;
   font-style: italic;
 }
+#listing-project-outputs .pub-authors strong { font-weight: inherit; color: inherit; }
 
 // ---------- "On this page" menu (Outputs page) ----------
 #TOC .nav-link.active,

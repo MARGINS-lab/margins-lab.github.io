@@ -2,7 +2,7 @@
 title: "Bridging Divides"
 subtitle: "Funded by Wellcome"
 image: ../images/projects/bridging-divides-2.png
-description: "The UCL workstream of Bridging Divides uses existing data from longitudinal population studies to make causal inferences about the mechanisms underlying gender disparities in youth mental health."
+description: "The UCL workstream of Bridging Divides, using existing data to examine why gender gaps in youth mental health emerge."
 listing:
   id: project-outputs
   contents: ../publications.yml
@@ -16,12 +16,21 @@ listing:
 
 ## About the UCL work package of Bridging Divides
 
-Bridging Divides is an international, interdisciplinary research project led by Dr Gemma Knowles (King's College London) and Dr Atsushi Nishida (Tokyo Metropolitan Institute of Medical Science). The project explores why girls and young women are significantly more likely than boys and young men to experience anxiety and depression in the UK and Japan. To learn more about the entire project and fantastic team behind it, click on the link above.
+Bridging Divides is an international, interdisciplinary research project led by Gemma Knowles (King's College London) and Atsushi Nishida (Tokyo Metropolitan Institute of Medical Science). The project explores why girls and young women are significantly more likely than boys and young men to experience anxiety and depression in the UK and Japan. At UCL, the workstream is led by [Darío Moreno-Agostino](../team/moreno-agostino-dario.qmd), with [Katie Thompson](../team/thompson-katie.qmd) leading its analytical work and the engagement with young people.
 
-## UCL team
+## Team
 
-- [Darío Moreno-Agostino](../team/moreno-agostino-dario.qmd) (UCL Work Package Lead)
-- [Katie Thompson](../team/thompson-katie.qmd)
+**UCL workstream**
+
+- [**Darío Moreno-Agostino**](../team/moreno-agostino-dario.qmd), Principal Research Fellow in Population Mental Health, University College London
+- [**Katie Thompson**](../team/thompson-katie.qmd), Research Fellow in Population Mental Health, University College London
+
+**The wider Bridging Divides team**
+
+Bridging Divides is a collaboration between researchers, young people, and international partners. To learn more about the entire project and fantastic team behind it, visit the project website.
+
+[Bridging Divides website →](https://www.bridging-divides.org/){.btn .btn-outline-primary}
+
 
 ## Outputs
 

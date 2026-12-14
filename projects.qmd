@@ -8,6 +8,7 @@ listing:
     - projects/bridging-divides.qmd
     - projects/csmh-data-hub.qmd
   sort: false
+  max-description-length: 350
   type: grid
   grid-columns: 3
   image-height: 170px
