@@ -2,7 +2,7 @@
 title: "CSMH Data Hub"
 subtitle: "Funded by the ESRC"
 image: ../images/projects/csmh-data-hub.png
-description: "The CSMH Data Hub focuses on using of existing data sources (including administrative and linked data) and cutting-edge statistical approaches to research on social inequalities in mental health."
+description: "The data and methods hub of the ESRC Centre for Society and Mental Health."
 listing:
   id: project-outputs
   contents: ../publications.yml
@@ -12,16 +12,25 @@ listing:
   sort: "date desc"
 ---
 
-[Centre for Society and Mental Health →](https://www.kcl.ac.uk/csmh){.btn .btn-outline-primary}
-
 ## About the Data Hub
 
-Part of the Centre for Society and Mental Health at King's College London, the Data Hub is co-led by Prof Jayati Das-Munshi (King's College London), Prof George Ploubidis (University College London), and [Darío Moreno-Agostino](../team/moreno-agostino-dario.qmd). It focuses on maximising the use of existing data sources (including administrative and linked data) and the application of cutting-edge statistical approaches in data analysis aligned with CSMH programmes of research on younger generations, marginalised communities, and work and welfare. To learn more about the ESRC Centre for Society and Mental Health, click on the link above.
+Part of the Centre for Society and Mental Health at King's College London, the Data Hub is co-led by Jayati Das-Munshi (King's College London), George Ploubidis (University College London), and [Darío Moreno-Agostino](../team/moreno-agostino-dario.qmd), with [Laura Havers](../team/havers-laura.qmd) leading its analytical work. The hub focuses on maximising the use of existing data sources (including administrative and linked data) and the application of cutting-edge statistical approaches in data analysis aligned with CSMH programmes of research on younger generations, marginalised communities, and work and welfare. 
 
 ## Team
 
-- [Laura Havers](../team/havers-laura.qmd)
-- [Darío Moreno-Agostino](../team/moreno-agostino-dario.qmd) (Data Hub co-lead)
+**Co-leads**
+
+- **Jayati Das-Munshi**, Professor of Social and Psychiatric Epidemiology, King's College London
+- [**Darío Moreno-Agostino**](../team/moreno-agostino-dario.qmd), Principal Research Fellow in Population Mental Health, University College London
+- **George Ploubidis**, Professor of Population Health and Statistics, and Director of the National Child Development Study and 1970 British Cohort Study, University College London
+
+**Research team**
+
+- [**Laura Havers**](../team/havers-laura.qmd), Postdoctoral Research Associate, King's College London
+
+To learn more about the wider ESRC Centre for Society and Mental Health, visit the centre's website.
+
+[ESRC Centre for Society and Mental Health website →](https://www.kcl.ac.uk/csmh){.btn .btn-outline-primary}
 
 ## Outputs
 

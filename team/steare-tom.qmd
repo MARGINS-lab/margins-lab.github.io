@@ -1,7 +1,7 @@
 ---
-title: "Tom Steare"
+title: "Thomas Steare"
 subtitle: "Research Fellow in Population Mental Health"
-description: "Short bio (1–2 sentences) shown on the About page."
+description: "Researches intersectional inequalities in youth mental health."
 image: ../images/team/steare-tom.jpg
 about:
   template: trestles
@@ -25,6 +25,4 @@ about:
     #   href: https://bsky.app/profile/...
 ---
 
-<!-- EDIT ME: longer bio. -->
-
-Tom is a Research Fellow in Population Mental Health working on [Making the Margins Visible](../projects/making-the-margins-visible.qmd).
+Thomas (he/him) is a Research Fellow at the UCL Centre for Longitudinal Studies where he works on the [Making the Margins Visible](../projects/making-the-margins-visible.qmd) project. He uses existing data to investigate inequalities in youth mental health across different social and intersectional identities.
