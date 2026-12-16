@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>lab-manual-public – MARGINS lab</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./images/logo-mark.svg" rel="icon" type="image/svg+xml">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-884e9745d960291ee1500fac6883fd0d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./images/logo-mark.svg" alt="MARGINS lab logo" class="navbar-logo light-content">
+    <img src="./images/logo-mark.svg" alt="MARGINS lab logo" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">margins</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text">About us</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./projects.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-outputs" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Outputs</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-outputs">    
+        <li>
+    <a class="dropdown-item" href="./outputs.html">
+ <span class="dropdown-text">All outputs</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="./outputs.html#peer-reviewed-articles">
+ <span class="dropdown-text">Peer-reviewed articles</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./outputs.html#preprints">
+ <span class="dropdown-text">Preprints</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./outputs.html#preregistrations">
+ <span class="dropdown-text">Preregistrations</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./outputs.html#reports">
+ <span class="dropdown-text">Reports and policy briefs</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./outputs.html#media">
+ <span class="dropdown-text">Blogs, media and talks</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./lab-manual.html"> 
+<span class="menu-text">Lab manual</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/MARGINS-lab"> <i class="bi bi-github" role="img" aria-label="MARGINS lab on GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+
+
+
+
+<!-- Generated from _private/lab-manual.docx. Do not edit: edit the Word document instead. -->
+<section id="margins-lab-manual-how-we-work-together" class="level2 Title">
+<h2 class="Title anchored" data-anchor-id="margins-lab-manual-how-we-work-together">MARGINS lab manual: how we work together</h2>
+<p>This manual sets out how we want to work together as a lab. It is intended to make expectations clearer, reduce hidden norms, and help everyone feel able to contribute, ask questions, make mistakes, learn, and grow. It is not meant to be a fixed rulebook, and it does not replace UCL policies, employment processes or student regulations. Instead, it is a shared reference point for creating a kind, rigorous and supportive research environment. It is a living document: we will revisit it regularly, at least annually, as the team changes and as we learn what works best. All team members are welcome to suggest changes at any time, including in one-to-one meetings, by email, or during a dedicated review discussion.</p>
+</section>
+<section id="values" class="level2">
+<h2 class="anchored" data-anchor-id="values">Values</h2>
+<section id="diversity-statement" class="level3">
+<h3 class="anchored" data-anchor-id="diversity-statement">Diversity statement</h3>
+<p>Our lab is committed to creating a fair, inclusive, and supportive research environment where people from all backgrounds feel able to speak, ask questions, contribute, learn, and thrive. We recognise that research is strengthened by diversity in lived experience, disciplinary background, career stage, age, nationality, race and ethnicity, religion or belief, sex and gender identity, sexual orientation, disability, caring responsibilities, socioeconomic background, and other identities and circumstances, and that these intersect.</p>
+<p>As a lab that studies social and structural inequalities in mental health, we recognise that racism, sexism, ableism, classism, xenophobia, homophobia, transphobia, and other systems of oppression intersect, and operate not only through individual behaviour but also through institutional norms and practices, including in academia, in our field, and in our own lab. Academic research does not yet reflect the diversity of the populations it studies. Addressing these inequalities is a shared responsibility, not something to leave to people from under-represented groups.</p>
+<p>We are an actively anti-racist and inclusive lab. In practice, this means:</p>
+<ul>
+<li><p><strong>How we treat each other and others</strong>: we oppose discrimination, harassment, exclusionary behaviour, and microaggressions (everyday comments or behaviours, often unintentional, that communicate exclusion or devaluation), as set out in our <a href="#code-of-conduct">Code of Conduct</a>. This applies to how we treat lab members, and also students, collaborators, visitors, research participants, and members of the public.</p></li>
+<li><p><strong>How we recruit</strong>: we advertise widely, beyond our own networks. We write role descriptions that value different routes into research, use diverse interview panels and structured assessment, and reflect on who applies and who is appointed.</p></li>
+<li><p><strong>How we do research</strong>: we aim to involve people with relevant lived experience in shaping our research through public involvement and co-production. We seek out collaborators, co-authors, speakers, and literature from a range of perspectives, and we think carefully about how we define and research group differences. We interpret any findings that indicate differences across social identities and positions in terms of social and structural processes of power and oppression that interact, not as presumed inherent characteristics.</p></li>
+<li><p><strong>How we prepare</strong>: this manual sets out inclusive norms and clear routes for raising concerns before anyone needs them, and we will keep them under review. We do not expect colleagues from minoritised groups to carry the work of improving the lab’s culture, and we hold each other accountable to the values outlined in this document, creating spaces to jointly reflect on the lab culture and practices.</p></li>
+<li><p><strong>How we work</strong>: we aim to make lab practices transparent so that expectations do not depend on informal knowledge or hidden norms. This manual is part of that commitment.</p></li>
+</ul>
+<p>We will review how we are doing against these commitments during yearly lab-manual and research-integrity meetings and update the statement as needed.</p>
+</section>
+<section id="code-of-conduct" class="level3">
+<h3 class="anchored" data-anchor-id="code-of-conduct">Code of conduct</h3>
+<p>We all share responsibility for making the lab a professional, supportive, and collaborative place to work. This includes treating colleagues, collaborators, students, professional services staff, participants, public contributors, and external partners with courtesy and respect; engaging constructively with others’ ideas; sharing credit generously and fairly; and taking responsibility for the quality, integrity, and reproducibility of our work. We aim to communicate clearly and in good time. That includes agreeing deadlines that are fair and manageable, discussing their feasibility openly, and being flexible when circumstances change and the unexpected happens (which it <em>will</em>). We will try to be kind to ourselves and each other when we fall short, while also taking concerns seriously and using them as opportunities to learn and improve.</p>
+<p>We start from the assumption that others are acting in good faith and do not intend to cause harm. The purpose of this code of conduct is not to police each other’s actions or language, but to support a culture in which we can be made aware when something we have said or done has had an unintended negative impact. Assuming good faith does not mean that intent outweighs impact. When someone tells us that something we said or did affected them, our first response should be to listen rather than to explain our intentions. We are all continuously learning, and we should be open to listening, reflecting, apologising where appropriate, and changing our behaviour or language when we become aware that it could be better.</p>
+<p>In practice, we ask each other to listen actively, avoid dismissive or exclusionary language (including microaggressions), attend and participate in agreed meetings where possible, respond to reasonable requests in a timely way, acknowledge others’ contributions, and be transparent about difficulties, delays, and mistakes. We respect each other’s working patterns (see <a href="#expectations-for-working-hours-remote-working-and-annual-leave"><em>Expectations for working hours, remote working, and annual leave</em></a>). We also avoid using private or exclusive channels when a discussion should include the wider group. Academic work can involve competition, but this lab operates as a team: we value each other’s different skills and lived experience, share our expertise generously, and recognise one person’s success as contributing to the success of the group as a whole.</p>
+<p>Some behaviour is never acceptable, whatever the intent: discrimination, harassment, bullying, victimisation, and sexual misconduct, including on the basis of any of the characteristics named in our diversity statement. These are not treated only as learning opportunities. They are addressed through the routes described in <em><a href="#raising-concerns">Raising concerns</a></em> below.</p>
+<p>Differences in seniority and contract security affect how easy it is to speak up. Those of us in more senior roles, including the lab lead, are bound by this code and have a particular responsibility to model it, invite feedback, and make it safe to raise concerns. If you witness behaviour that conflicts with this code, we encourage you to act in whatever way feels safe: checking in with the person affected, saying something at the time, or raising it later. This code applies wherever we work together: in person, online, in shared channels, at conferences, and at lab social events.</p>
+</section>
+<section id="raising-concerns" class="level3">
+<h3 class="anchored" data-anchor-id="raising-concerns">Raising concerns</h3>
+<p>Lab members can raise concerns, disagreements, or interpersonal issues early, informally or formally, and no one will face negative consequences for raising a concern in good faith. Many issues can be resolved informally, by talking with the person concerned, with the lab lead, or with another trusted colleague who can help think through next steps, and agreeing practical changes where needed.</p>
+<p>Concerns about behaviour that is never acceptable under the code of conduct can be raised with the lab lead or, if you would prefer to speak to someone outside the lab, with <a href="https://profiles.ucl.ac.uk/48171-george-ploubidis">George Ploubidis</a> (Professor of Population Health and Statistics at UCL), who has agreed to act as a point of contact for lab members. Confidential informal support is also available from UCL’s network of trained <a href="https://www.ucl.ac.uk/equality-diversity-inclusion/dignity-ucl/dignity-advisers">Dignity Advisers</a>. No one is expected to raise a concern with someone who is involved in it or with whom they do not feel safe. UCL’s <a href="https://report-support.ucl.ac.uk/">Report + Support</a> service allows staff and students to report anonymously or with contact details, and to seek support from an adviser.</p>
+<p>The person raising a concern should be able to choose, as far as possible, what happens next: informal advice, practical support, a facilitated conversation where appropriate, formal reporting, or signposting to specialist services. Confidentiality will be respected as far as possible, and there may be limits where there is risk of harm or where formal procedures require action.</p>
+</section>
+<section id="wellbeing-and-mental-health" class="level3">
+<h3 class="anchored" data-anchor-id="wellbeing-and-mental-health">Wellbeing and mental health</h3>
+<p>Academic success should not come at the cost of physical or mental health. Lab members are encouraged to take breaks, use annual leave, seek help early, and raise workload or wellbeing concerns before they become unmanageable. The lab lead will make space for realistic workload planning, supportive check-ins, and signposting to appropriate support. Lab members are not expected to disclose personal health information, and any support is guided by the individual’s needs and preferences.</p>
+</section>
+</section>
+<section id="day-to-day" class="level2">
+<h2 class="anchored" data-anchor-id="day-to-day">Day to day</h2>
+<section id="expectations-for-working-hours-remote-working-and-annual-leave" class="level3">
+<h3 class="anchored" data-anchor-id="expectations-for-working-hours-remote-working-and-annual-leave">Expectations for working hours, remote working, and annual leave</h3>
+<p>We value flexibility, trust, and sustainability. Lab members should work in ways that meet the requirements of their role, funding, visa conditions where relevant, and institutional policies, while also protecting time for rest, caring responsibilities, health, and life outside work. We recognise that people have different working styles, levels of confidence, health needs, and prior experience of academic environments.</p>
+<p>Our contact hours are 10am to 4pm, in line with <a href="https://www.ucl.ac.uk/human-resources/hr-policies-procedures-and-advice/z-policies/hybrid-working-guidance-all-staff">UCL’s “core” hours</a>, and there is no expectation that messages are answered outside them or during any kind of leave. Within that, lab members can organise their workload in the way that best works for them, and we aim to keep one day a week free of meetings. Occasional out-of-hours work, for example with collaborators in other time zones or at conferences, is agreed in advance and compensated with equivalent time off. We have regular shared office days as an anchor for collaboration.</p>
+<p>Lab members are encouraged to use all their annual leave. Periods of higher workload should be exceptional, planned where possible, and followed by recovery time.</p>
+</section>
+<section id="overview-of-regular-meetings-and-expectation-for-participation" class="level3">
+<h3 class="anchored" data-anchor-id="overview-of-regular-meetings-and-expectation-for-participation">Overview of regular meetings and expectation for participation</h3>
+<p>Our regular meetings include one-to-one supervision, fortnightly lab meetings (with discussions, brainstorming, and journal clubs, among others), project meetings, and meetings with collaborators and public contributors. Expectations for taking part are fair to each person’s role, career stage, working pattern, and project involvement. Meetings should have a clear purpose. We meet in person where possible, with hybrid or online options based on people’s needs, and adapt schedules to each project’s phase. We also hold regular lab socials and celebrate each other’s successes.</p>
+</section>
+<section id="communication-and-feedback" class="level3">
+<h3 class="anchored" data-anchor-id="communication-and-feedback">Communication and feedback</h3>
+<p>We really value open and honest communication: nothing affecting your work is too big or small to bring to your supervisor, and other routes are set out in <a href="#raising-concerns"><em>Raising concerns</em></a>. Feedback is a two-way street, and we welcome (and seek) feedback not only from supervisor to supervisee but also the other way. We aim to be specific, constructive, and kind, paying attention to the confidence and development of the person receiving it.</p>
+</section>
+<section id="common-lab-language" class="level3">
+<h3 class="anchored" data-anchor-id="common-lab-language">Common lab language</h3>
+<p>The lab language is English. Not all the lab members are native English speakers, so we will be patient when communicating and value contributions for their content, not their fluency. AI tools may be used to proofread written text (see <a href="#use-of-ai-tools-in-research-and-writing"><em>Use of AI tools in research and writing</em></a>).</p>
+</section>
+<section id="sustainability" class="level3">
+<h3 class="anchored" data-anchor-id="sustainability">Sustainability</h3>
+<p>We aim to reduce the environmental impact of our work. In practice, we will:</p>
+<ul>
+<li><p>Choose lower-carbon travel where reasonable, such as rail for journeys within the UK and to nearby European destinations, and consider attending online when in-person attendance adds little;</p></li>
+<li><p>Run computationally intensive analyses efficiently, for example by testing code on subsets before full runs and avoiding unnecessary re-runs;</p></li>
+<li><p>Reduce waste, for example, by avoiding single-use items at lab events.</p></li>
+</ul>
+<p>Sustainable choices should not come at the expense of accessibility, caring responsibilities, or career opportunities, and we will cover the extra cost of lower-carbon travel where funder rules allow.</p>
+</section>
+</section>
+<section id="research-practice" class="level2">
+<h2 class="anchored" data-anchor-id="research-practice">Research practice</h2>
+<section id="expectations-for-record-keeping-open-science-and-reproducibility" class="level3">
+<h3 class="anchored" data-anchor-id="expectations-for-record-keeping-open-science-and-reproducibility">Expectations for record keeping, open science, and reproducibility</h3>
+<p>We aim to make our research as transparent, reproducible, and useful as possible, while respecting ethical approvals, data access conditions, confidentiality requirements, and disclosure-control rules. Where appropriate, and unless there is a clear ethical, legal, or practical reason not to, we will pre-register confirmatory studies and clearly distinguish pre-specified from exploratory analyses. We aim to share the code required for data management and analysis, to have analysis code for papers and major outputs reviewed by at least one other team member before submission, and to share preprints when appropriate.</p>
+</section>
+<section id="data-governance-confidentiality-and-disclosure-control" class="level3">
+<h3 class="anchored" data-anchor-id="data-governance-confidentiality-and-disclosure-control">Data governance, confidentiality, and disclosure control</h3>
+<p>We often work with sensitive survey, cohort, administrative, and linked data. We follow the relevant data access agreements, ethical approvals, and the <a href="https://ukdataservice.ac.uk/help/secure-lab/what-is-the-five-safes-framework/">Five Safes</a> framework, and check all outputs for disclosure risk before they are released, with particular care for small groups and intersections of characteristics.</p>
+</section>
+<section id="use-of-ai-tools-in-research-and-writing" class="level3">
+<h3 class="anchored" data-anchor-id="use-of-ai-tools-in-research-and-writing">Use of AI tools in research and writing</h3>
+<p>AI tools may support our work, for example in checking grammar and style, writing and debugging code, and searching the literature. We treat all AI output as a draft: code is reviewed and tested, literature is checked against primary sources, and AI use is disclosed in manuscripts. We never enter restricted research data or confidential documents, such as manuscripts or grant applications under review, into AI tools not approved for them, and we do not use AI for peer review unless the journal or funder allows it.</p>
+</section>
+<section id="what-contributions-constitute-authorship-on-a-scientific-paper" class="level3">
+<h3 class="anchored" data-anchor-id="what-contributions-constitute-authorship-on-a-scientific-paper">What contributions constitute authorship on a scientific paper</h3>
+<p>We will aim to discuss authorship early, and revisit it as projects evolve, based on substantive scholarly contribution rather than status, seniority, employment category, or friendship. We will follow established guidance for authorship and acknowledgements (<a href="https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html">ICMJE recommendations</a>), according to which authorship requires:</p>
+<ul>
+<li><p>Substantial contribution to the conception or design of the work, or data acquisition, preparation, analysis or interpretation; AND</p></li>
+<li><p>Drafting or critically revising the content; AND</p></li>
+<li><p>Approval of the final version; AND</p></li>
+<li><p>Willingness to take appropriate responsibility for the work.</p></li>
+</ul>
+<p>The <a href="https://credit.niso.org/">CRediT taxonomy</a> may be used to declare contribution statements.</p>
+<p>We will aim to fairly recognise other contributions that may not meet all the above authorship criteria, for example, by including explicit acknowledgements (ensuring prior consent from the acknowledged person or organisation).</p>
+<p>Disagreements should be addressed as early as possible through open discussion, with reference to disciplinary norms, journal requirements, and institutional guidance.</p>
+<p>While following authorship criteria and journal or institutional guidance, we will aim to be inclusive in authorship discussions, particularly with regard to early career researchers, valuing and crediting different people’s contributions.</p>
+<p>We will discuss authorship, acknowledgement, naming preferences, and payment/reimbursement early where public contributors (e.g., members of lived experience advisory groups) are substantially involved in a project.</p>
+</section>
+<section id="expectations-for-outputs" class="level3">
+<h3 class="anchored" data-anchor-id="expectations-for-outputs">Expectations for outputs</h3>
+<p>Expectations for outputs will depend on the role and requirements from the project and funder that the role may be linked to. Outputs can take on many forms, not only including scientific manuscripts but also public engagement, writing blogs, developing and delivering workshops, teaching, and supervising. These will be agreed with each lab member taking into account as much as possible their preferences and circumstances, within any such requirements and in line with the job description (when applicable).</p>
+<p>We recognise that some of the practices that we encourage in the lab (for example, preregistration and public involvement and co-production) require time. We will prioritise quality over quantity, while ensuring that realistic deadlines and output commitments are met.</p>
+</section>
+<section id="working-with-public-contributors-and-lived-experience-advisors" class="level3">
+<h3 class="anchored" data-anchor-id="working-with-public-contributors-and-lived-experience-advisors">Working with public contributors and lived experience advisors</h3>
+<p>When we work with young people, public contributors, lived experience advisors, third-sector organisations, or other non-academic partners, we will treat their expertise as central to the research rather than as an add-on. We will aim to make meetings accessible, purposeful, and respectful of people’s time. This includes using clear language, explaining technical terms, providing materials in advance where helpful, recognising contributions appropriately, offering reimbursement or payment where applicable (as appropriate and considering contributors’ preferences), and being clear about how feedback will be used. We will avoid tokenistic involvement and will be honest about what can and cannot be changed within a project.</p>
+<p>When engaging with children and adults at risk, we will follow <a href="https://www.ucl.ac.uk/human-resources/hr-policies-procedures-and-advice/z-policies/safeguarding-children-and-adults-risk-policy-and">UCL safeguarding guidelines</a>.</p>
+</section>
+<section id="working-on-sensitive-research-topics" class="level3">
+<h3 class="anchored" data-anchor-id="working-on-sensitive-research-topics">Working on sensitive research topics</h3>
+<p>Our work frequently involves sensitive topics, including mental health, self-harm, suicide, inequalities, discrimination, marginalisation, or difficult life experiences. We will aim to discuss these topics with care, avoiding sensationalising or stigmatising language. When meetings, presentations, or materials include potentially distressing content, we will consider using content warnings, signposting support, and allowing people to step away if needed. We will also make space for debriefing after difficult discussions where appropriate, especially when working with young people, lived experience advisors, or partners outside academia.</p>
+</section>
+</section>
+<section id="development" class="level2">
+<h2 class="anchored" data-anchor-id="development">Development</h2>
+<section id="supervision-mentoring-and-career-development" class="level3">
+<h3 class="anchored" data-anchor-id="supervision-mentoring-and-career-development">Supervision, mentoring, and career development</h3>
+<p>The lab should be a place where people can develop as researchers and as colleagues. One-to-one meetings should include space not only for project updates, but also for discussing workload, training needs, career goals, confidence, authorship, opportunities, and any barriers to doing good work. Lab members are encouraged to suggest training or resources whenever the support they need is not available within the lab.</p>
+<p>We will aim to support fair access to opportunities such as conferences, training, leadership roles, collaborations, and first-author papers, and to make decisions about opportunities as transparently as possible. We will support lab members to progress along their preferred career pathways, including through advice and support on promotion and pay progression, applications for next roles, and grant applications.</p>
+<p>Time for career development is part of every role in the lab, whatever the funding source. UCL has signed the <a href="https://www.ucl.ac.uk/human-resources/sites/human_resources/files/researcher-development-concordat_sept2019.pdf">Concordat to Support the Career Development of Researchers</a>, which sets a minimum of 10 days for professional development pro rata per year. We see this as a floor, not a target. How much time, and when, will be agreed with each lab member, taking into account the project stage and any commitments to funders. Taking on something new will often mean setting something else aside or adjusting timelines, and we will make those trade-offs explicitly rather than simply adding to people’s workload. We aim to offer similar flexibility across the lab, shaped by each person’s goals, and without development coming at the expense of anyone’s wellbeing or the project’s commitments.</p>
+</section>
+<section id="expectations-and-funding-for-conference-and-training-opportunities" class="level3">
+<h3 class="anchored" data-anchor-id="expectations-and-funding-for-conference-and-training-opportunities">Expectations and funding for conference and training opportunities</h3>
+<p>Lab members are encouraged to attend conferences and training relevant to their work and career goals. Because funding for these opportunities depends on how each role is funded (for example, project grants, fellowships, or studentships), we discuss opportunities in one-to-ones and aim to share them fairly. We consider relevance to each person’s project and goals, give priority to people presenting their work and to those who have had fewer opportunities recently, and explain our reasons when a request cannot be supported. We encourage everyone to apply for external bursaries and travel grants. When planning travel, see <a href="#sustainability">Sustainability</a>.</p>
+</section>
+</section>
+<section id="people" class="level2">
+<h2 class="anchored" data-anchor-id="people">People</h2>
+<section id="list-of-lab-members-and-alumni" class="level3">
+<h3 class="anchored" data-anchor-id="list-of-lab-members-and-alumni">List of lab members and alumni</h3>
+<p>We will keep an up-to-date list of current members and alumni, including names, roles, broad research interests, institutional affiliation, and preferred contact or profile links where appropriate. The purpose is to make the team visible, support collaboration, recognise contributions, and help prospective students, staff, collaborators, and public contributors understand who is involved in the lab. Alumni may be included with their consent and, where relevant, with a brief note on their next role or destination. Alumni will be welcome to join lab meetings and socials if they wish.</p>
+</section>
+<section id="visa-support-available-to-overseas-applicants" class="level3">
+<h3 class="anchored" data-anchor-id="visa-support-available-to-overseas-applicants">Visa support available to overseas applicants</h3>
+<p>Where roles are open to overseas applicants, job adverts and recruitment materials will state clearly whether visa sponsorship may be available, what constraints may apply, and where applicants can find authoritative UCL guidance (for example, the <a href="https://www.ucl.ac.uk/human-resources/hr-policies-procedures-and-advice/z-policies/immigration">UCL summary of UK immigration information relevant to university staff</a>). We cannot provide personal immigration advice, but we will aim to make recruitment processes transparent, avoid unnecessary barriers, and signpost applicants to UCL HR, the relevant departmental HR contact, or registered immigration advisers where personal advice is needed.</p>
+</section>
+<section id="sources-of-inspiration" class="level3">
+<h3 class="anchored" data-anchor-id="sources-of-inspiration">Sources of inspiration</h3>
+<p>This manual was developed with reference to the SAFE Labs Handbook (<a href="https://safelabs.info/handbook/" class="uri">https://safelabs.info/handbook/</a>) and examples from other labs, including the APEAL/PsycEpi (<a href="https://www.psychepi.com/about/values-and-code-of-conduct/" class="uri">https://www.psychepi.com/about/values-and-code-of-conduct/</a>) and Coen Lab’s “Lab life” page (<a href="https://coen-lab.com/lab-life/" class="uri">https://coen-lab.com/lab-life/</a>). These have been adapted to reflect our local team context and UCL policies.</p>
+<p><strong>Latest revision</strong>: 16 December 2026</p>
+<p><strong>Contributors</strong>: Tom Metherell, Darío Moreno-Agostino, Merle Schlief, Thomas Steare, Katie Thompson.</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  // 1. Links to other websites open in a new tab (everywhere: page text, menu, profile buttons).
+  document.querySelectorAll("a[href]").forEach(function (link) {
+    var url;
+    try { url = new URL(link.getAttribute("href"), window.location.href); } catch (e) { return; }
+    var external = (url.protocol === "http:" || url.protocol === "https:") &&
+                   url.hostname !== window.location.hostname;
+    if (external) {
+      link.setAttribute("target", "_blank");
+      link.setAttribute("rel", "noopener");
+    }
+  });
+
+  // 2. Navbar drop-downs (e.g. Outputs):
+  //    - On computers (mouse + wide screen): the menu opens on hover (see styles.scss),
+  //      and clicking "Outputs" goes to the Outputs page.
+  //    - On phones and tablets: tapping "Outputs" opens the menu as usual ("All outputs" is the first item).
+  var desktop = window.matchMedia("(hover: hover) and (min-width: 992px)");
+  document.querySelectorAll(".navbar .dropdown").forEach(function (dropdown) {
+    var toggle = dropdown.querySelector(".dropdown-toggle");
+    var firstItem = dropdown.querySelector(".dropdown-menu a.dropdown-item");
+    if (!toggle || !firstItem) return;
+    toggle.addEventListener("click", function (event) {
+      if (desktop.matches) {
+        event.preventDefault();
+        event.stopPropagation();
+        window.location.href = firstItem.href;
+      }
+    }, true);
+  });
+});
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© 2026 MARGINS lab</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

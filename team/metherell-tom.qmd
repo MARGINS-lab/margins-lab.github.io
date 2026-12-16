@@ -30,4 +30,4 @@ about:
       href: mailto:t.metherell@ucl.ac.uk
 ---
 
-Tom is a postdoctoral researcher. He completed his PhD under the supervision of George Ploubidis and Darío Moreno Agostino at the [Centre for Longitudinal Studies](https://cls.ucl.ac.uk/). His thesis focused on methodological developments in investigating digital mental health in young people.
+Tom (he/him) is a postdoctoral researcher. He completed his PhD under the supervision of George Ploubidis and Darío Moreno Agostino at the [Centre for Longitudinal Studies](https://cls.ucl.ac.uk/). His thesis focused on methodological developments in investigating digital mental health in young people.

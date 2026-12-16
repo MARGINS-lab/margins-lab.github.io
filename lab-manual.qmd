@@ -1,20 +1,19 @@
 ---
 title: "Lab manual"
+subtitle: "How we work together"
+toc: true
+toc-depth: 3
+toc-title: "In this manual"
+shortcodes:
+  - _includes/public-manual.lua
 ---
 
-Our lab manual sets out how we work together: our values, ways of working, data and code practices, authorship, and support for team members.
-
-::: {.callout-note}
-## Coming soon
-The current version of the lab manual will be published here shortly.
-:::
-
 <!--
-WHEN THE MANUAL IS READY, choose one of these options:
-
-Option A (PDF): put the file in the files/ folder as lab-manual.pdf, then replace the callout above with:
-  [Download the lab manual (PDF)](files/lab-manual.pdf){.btn .btn-primary}
-
-Option B (web page): write the manual directly on this page in Markdown, using ## headings for sections,
-and add  toc: true  under the title at the top so a table of contents appears.
+The text of this page is generated from the master Word document of the lab manual:
+  1. Save the latest version as _private/lab-manual.docx (this folder is never uploaded to GitHub).
+  2. Render the website. Sections under "Internal" headings are left out automatically.
+  3. Commit and push as usual (this updates lab-manual-public.md and the website, never the Word file).
+See the README ("Lab manual") for details.
 -->
+
+{{< public-manual >}}
