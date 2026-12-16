@@ -16,12 +16,6 @@
     "items": []
   },
   {
-    "listing": "/index.html",
-    "items": [
-      "/news/2026-12-03-website-launch.html"
-    ]
-  },
-  {
     "listing": "/about.html",
     "items": [
       "/team/havers-laura.html",
@@ -33,9 +27,15 @@
     ]
   },
   {
+    "listing": "/index.html",
+    "items": [
+      "/news/2026-12-21-website-launch.html"
+    ]
+  },
+  {
     "listing": "/news.html",
     "items": [
-      "/news/2026-12-03-website-launch.html"
+      "/news/2026-12-21-website-launch.html"
     ]
   },
   {

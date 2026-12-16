@@ -1,6 +1,6 @@
 ---
 title: "Our new website is live"
-date: 2026-12-03
+date: 2026-12-21
 description: "Welcome to the MARGINS lab website, where we'll share our projects, outputs and news."
 ---
 
