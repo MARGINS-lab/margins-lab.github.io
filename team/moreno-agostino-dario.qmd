@@ -19,6 +19,12 @@ about:
       href: https://github.com/dmorenoagostino
     - text: Bluesky        # the butterfly icon is added automatically for bsky.app links
       href: https://bsky.app/profile/dmorenoagostino.bsky.social
+    - icon: linkedin
+      text: LinkedIn
+      href: https://linkedin.com/in/dmorenoagostino
+    - icon: envelope
+      text: Email
+      href: mailto:d.moreno@ucl.ac.uk
 ---
 
 Darío (he/him) is a Principal Research Fellow in Population Mental Health at the UCL Centre for Longitudinal Studies, where he leads a research programme on social and structural inequalities in population mental health.

@@ -8,12 +8,12 @@ about:
   image-shape: rounded
   image-width: 14em
   links:
-    - icon: mortarboard
-      text: Google Scholar
-      href: https://scholar.google.co.uk/citations?hl=en&user=wZ0Gl9wAAAAJ
     - icon: building
       text: UCL profile
       href: https://profiles.ucl.ac.uk/81584-merle-schlief
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.co.uk/citations?hl=en&user=wZ0Gl9wAAAAJ
     # More options (remove the # at the start of each line to use one):
     # - icon: globe
     #   text: Website
