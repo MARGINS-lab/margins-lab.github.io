@@ -1,8 +1,8 @@
 ---
 title: "Laura Havers"
 subtitle: "Postdoctoral Research Associate"
-description: "Short bio (1–2 sentences) shown on the About page."
-image: ../images/team/havers-laura.jpg   # replace this file with the headshot (same name)
+description: "Researching intersectional inequalities in young people’s mental health service use and consent to data linkages."
+image: ../images/team/havers-laura.jpg
 about:
   template: trestles
   image-shape: rounded
@@ -25,6 +25,6 @@ about:
     #   href: https://bsky.app/profile/...
 ---
 
-<!-- EDIT ME: longer bio. -->
-
-Laura is a Postdoctoral Research Associate working on the [CSMH Data Hub](../projects/csmh-data-hub.qmd).
+Laura (she/her) is a Postdoctoral Research Associate at the ESRC Centre for Society and Mental Health, King’s College London. She works within the Cohorts and Statistics platform [(Data Hub)](../projects/csmh-data-hub.qmd), using longitudinal population studies to investigate intersectional inequalities in young people’s mental health service use and consent to data linkage.
+ 
+Laura’s research uses quantitative approaches to understand common and severe mental health difficulties across diverse populations. Her broader interests include dimensional models of psychopathology and the methodological challenges associated with measuring, modelling and mapping mental health across different social-structural contexts.

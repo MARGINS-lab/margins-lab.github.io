@@ -15,7 +15,7 @@ listing:
 
 We are an interdisciplinary team working on social and structural inequalities in population mental health. Click on a team member to read more about them.
 
-## Our team
+## Our team (in alphabetical order)
 
 ::: {#team}
 :::
