@@ -455,7 +455,7 @@ including the APEAL/PsycEpi
 Lab's "Lab life" page (<https://coen-lab.com/lab-life/>). These have
 been adapted to reflect our local team context and UCL policies.
 
-**Latest revision**: 16 December 2026
+**Latest revision**: 17 December 2026
 
-**Contributors**: Tom Metherell, Darío Moreno-Agostino, Merle Schlief,
-Thomas Steare, Katie Thompson.
+**Contributors**: Laura Havers, Tom Metherell, Darío Moreno-Agostino,
+Merle Schlief, Thomas Steare, Katie Thompson.
