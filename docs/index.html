@@ -258,19 +258,19 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="latest-news">Latest news</h2>
 <div id="listing-latest-news" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1797811200000" data-listing-file-modified-sort="1797437142099" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="27">
+<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1797552000000" data-listing-file-modified-sort="1797594393071" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="27">
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="./news/2026-12-21-website-launch.html" class="no-external">Our new website is live</a>
+<a href="./news/2026-12-18-website-launch.html" class="no-external">Our new website is live</a>
 </h3>
-<div class="delink listing-description"><a href="./news/2026-12-21-website-launch.html" class="no-external">
+<div class="delink listing-description"><a href="./news/2026-12-18-website-launch.html" class="no-external">
 <p>Welcome to the MARGINS lab website, where we’ll share our projects, outputs and news.</p>
 </a></div>
 </div>
 <div class="metadata">
-<a href="./news/2026-12-21-website-launch.html" class="no-external">
+<a href="./news/2026-12-18-website-launch.html" class="no-external">
 <div class="listing-date">
-21 December 2026
+18 December 2026
 </div>
 </a>
 </div>
@@ -288,39 +288,73 @@ window.Quarto = {
 
 </main> <!-- /main -->
 <script>
+
 document.addEventListener("DOMContentLoaded", function () {
 
+
+
   // 1. Links to other websites open in a new tab (everywhere: page text, menu, profile buttons).
+
   document.querySelectorAll("a[href]").forEach(function (link) {
+
     var url;
+
     try { url = new URL(link.getAttribute("href"), window.location.href); } catch (e) { return; }
+
     var external = (url.protocol === "http:" || url.protocol === "https:") &&
+
                    url.hostname !== window.location.hostname;
+
     if (external) {
+
       link.setAttribute("target", "_blank");
+
       link.setAttribute("rel", "noopener");
+
     }
+
   });
 
+
+
   // 2. Navbar drop-downs (e.g. Outputs):
+
   //    - On computers (mouse + wide screen): the menu opens on hover (see styles.scss),
+
   //      and clicking "Outputs" goes to the Outputs page.
+
   //    - On phones and tablets: tapping "Outputs" opens the menu as usual ("All outputs" is the first item).
+
   var desktop = window.matchMedia("(hover: hover) and (min-width: 992px)");
+
   document.querySelectorAll(".navbar .dropdown").forEach(function (dropdown) {
+
     var toggle = dropdown.querySelector(".dropdown-toggle");
+
     var firstItem = dropdown.querySelector(".dropdown-menu a.dropdown-item");
+
     if (!toggle || !firstItem) return;
+
     toggle.addEventListener("click", function (event) {
+
       if (desktop.matches) {
+
         event.preventDefault();
+
         event.stopPropagation();
+
         window.location.href = firstItem.href;
+
       }
+
     }, true);
+
   });
+
 });
+
 </script>
+
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -394,7 +428,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/www\.marginslab\.org\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

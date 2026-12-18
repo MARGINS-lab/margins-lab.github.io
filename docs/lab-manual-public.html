@@ -313,8 +313,8 @@ ul.task-list li input[type="checkbox"] {
 <section id="sources-of-inspiration" class="level3">
 <h3 class="anchored" data-anchor-id="sources-of-inspiration">Sources of inspiration</h3>
 <p>This manual was developed with reference to the SAFE Labs Handbook (<a href="https://safelabs.info/handbook/" class="uri">https://safelabs.info/handbook/</a>) and examples from other labs, including the APEAL/PsycEpi (<a href="https://www.psychepi.com/about/values-and-code-of-conduct/" class="uri">https://www.psychepi.com/about/values-and-code-of-conduct/</a>) and Coen Lab’s “Lab life” page (<a href="https://coen-lab.com/lab-life/" class="uri">https://coen-lab.com/lab-life/</a>). These have been adapted to reflect our local team context and UCL policies.</p>
-<p><strong>Latest revision</strong>: 16 December 2026</p>
-<p><strong>Contributors</strong>: Tom Metherell, Darío Moreno-Agostino, Merle Schlief, Thomas Steare, Katie Thompson.</p>
+<p><strong>Latest revision</strong>: 17 December 2026</p>
+<p><strong>Contributors</strong>: Laura Havers, Tom Metherell, Darío Moreno-Agostino, Merle Schlief, Thomas Steare, Katie Thompson.</p>
 
 
 </section>
@@ -322,39 +322,73 @@ ul.task-list li input[type="checkbox"] {
 
 </main> <!-- /main -->
 <script>
+
 document.addEventListener("DOMContentLoaded", function () {
 
+
+
   // 1. Links to other websites open in a new tab (everywhere: page text, menu, profile buttons).
+
   document.querySelectorAll("a[href]").forEach(function (link) {
+
     var url;
+
     try { url = new URL(link.getAttribute("href"), window.location.href); } catch (e) { return; }
+
     var external = (url.protocol === "http:" || url.protocol === "https:") &&
+
                    url.hostname !== window.location.hostname;
+
     if (external) {
+
       link.setAttribute("target", "_blank");
+
       link.setAttribute("rel", "noopener");
+
     }
+
   });
 
+
+
   // 2. Navbar drop-downs (e.g. Outputs):
+
   //    - On computers (mouse + wide screen): the menu opens on hover (see styles.scss),
+
   //      and clicking "Outputs" goes to the Outputs page.
+
   //    - On phones and tablets: tapping "Outputs" opens the menu as usual ("All outputs" is the first item).
+
   var desktop = window.matchMedia("(hover: hover) and (min-width: 992px)");
+
   document.querySelectorAll(".navbar .dropdown").forEach(function (dropdown) {
+
     var toggle = dropdown.querySelector(".dropdown-toggle");
+
     var firstItem = dropdown.querySelector(".dropdown-menu a.dropdown-item");
+
     if (!toggle || !firstItem) return;
+
     toggle.addEventListener("click", function (event) {
+
       if (desktop.matches) {
+
         event.preventDefault();
+
         event.stopPropagation();
+
         window.location.href = firstItem.href;
+
       }
+
     }, true);
+
   });
+
 });
+
 </script>
+
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -428,7 +462,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/www\.marginslab\.org\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
