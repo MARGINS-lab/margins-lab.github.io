@@ -15,12 +15,10 @@ Lab GitHub: <https://github.com/MARGINS-lab>
 | Projects page | `projects.qmd` |
 | Individual projects | `projects/` (card order is set in `projects.qmd`) |
 | Outputs (all types) | `publications.yml` (layout in `outputs.qmd`) |
-| Lab manual | `lab-manual.qmd` (+ PDF in `files/` later) |
+| Lab manual | `lab-manual.qmd` |
 | Logo | `images/logo-mark.svg` |
 | Colours, fonts and style tweaks | `styles.scss` |
 | The finished website (generated, do not edit) | `docs/` |
-
-Look for `EDIT ME` comments in the files.
 
 ## Pictures
 
@@ -53,20 +51,6 @@ photo, keeping exactly the same file name** (lowercase, `.jpg`):
    [Bootstrap Icons](https://icons.getbootstrap.com/), e.g. `building` (institutional profile),
    `mortarboard` (Google Scholar), `github`, `globe` (website), `linkedin`, `mastodon`,
    `person-vcard` (ORCID). Bluesky links need no icon line: the butterfly is added automatically. If an icon doesn't show, try another name: the text label still works.
-
-## First-time setup
-
-The repository is `margins-lab.github.io`, owned by the MARGINS-lab organisation on GitHub. It stays
-private while collaborators review the site, and becomes public at launch.
-
-1. Unzip this folder somewhere sensible (not inside OneDrive if you can avoid it).
-2. Double-click `margins-lab.github.io.Rproj` to open it in RStudio.
-3. In RStudio's **Build** tab, click **Render Website** (or run `quarto render` in the Terminal tab).
-   The site opens in a preview window, and the finished files appear in `docs/`.
-4. In **GitHub Desktop**: *File > Add local repository*, choose this folder, and accept the offer to
-   create a repository. Then click **Publish repository**: name `margins-lab.github.io`,
-   **Organization: MARGINS-lab**, and keep **"Keep this code private"** ticked.
-5. On github.com, invite collaborators: repository **Settings > Collaborators and teams > Add people**.
 
 ## Reviewing the site (collaborators)
 
