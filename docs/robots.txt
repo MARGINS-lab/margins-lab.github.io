@@ -1,1 +1,1 @@
-Sitemap: https://margins-lab.github.io/sitemap.xml
+Sitemap: www.marginslab.org/sitemap.xml
