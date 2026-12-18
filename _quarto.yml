@@ -6,7 +6,7 @@ website:
   title: "MARGINS lab"    # used in browser tabs and search results
   description: "MARGINS lab, a research group at the UCL Centre for Longitudinal Studies working on social and structural inequalities in population mental health"
   favicon: images/logo-mark.svg
-  # site-url: "https://margins-lab.github.io/"   # remove the # at launch (or use your own domain)
+  site-url: "https://margins-lab.github.io/"
   navbar:
     logo: images/logo-mark.svg
     logo-alt: "MARGINS lab logo"

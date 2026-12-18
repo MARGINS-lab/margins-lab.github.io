@@ -254,7 +254,7 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="our-team-in-alphabetical-order">Our team (in alphabetical order)</h2>
 <div id="listing-team" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1797493790166" data-listing-reading-time-sort="1" data-listing-word-count-sort="89">
+<div class="g-col-1" data-index="0" data-listing-file-modified-sort="1797594393116" data-listing-reading-time-sort="1" data-listing-word-count-sort="89">
 <a href="./team/havers-laura.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -273,7 +273,7 @@ Postdoctoral Research Associate
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-listing-file-modified-sort="1797247401531" data-listing-reading-time-sort="1" data-listing-word-count-sort="40">
+<div class="g-col-1" data-index="1" data-listing-file-modified-sort="1797594393119" data-listing-reading-time-sort="1" data-listing-word-count-sort="40">
 <a href="./team/metherell-tom.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -292,7 +292,7 @@ Wellcome Trust Transition Fund Research Assistant
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-listing-file-modified-sort="1797496500521" data-listing-reading-time-sort="1" data-listing-word-count-sort="69">
+<div class="g-col-1" data-index="2" data-listing-file-modified-sort="1797594393119" data-listing-reading-time-sort="1" data-listing-word-count-sort="69">
 <a href="./team/moreno-agostino-dario.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -311,7 +311,7 @@ Principal Research Fellow · MARGINS lab lead
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="3" data-listing-file-modified-sort="1797493671279" data-listing-reading-time-sort="1" data-listing-word-count-sort="59">
+<div class="g-col-1" data-index="3" data-listing-file-modified-sort="1797594393119" data-listing-reading-time-sort="1" data-listing-word-count-sort="59">
 <a href="./team/schlief-merle.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -330,7 +330,7 @@ PhD candidate
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="4" data-listing-file-modified-sort="1796981463255" data-listing-reading-time-sort="1" data-listing-word-count-sort="40">
+<div class="g-col-1" data-index="4" data-listing-file-modified-sort="1797594393131" data-listing-reading-time-sort="1" data-listing-word-count-sort="40">
 <a href="./team/steare-tom.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -349,7 +349,7 @@ Research Fellow in Population Mental Health
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="5" data-listing-file-modified-sort="1796984388703" data-listing-reading-time-sort="1" data-listing-word-count-sort="99">
+<div class="g-col-1" data-index="5" data-listing-file-modified-sort="1797594393133" data-listing-reading-time-sort="1" data-listing-word-count-sort="99">
 <a href="./team/thompson-katie.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -378,39 +378,141 @@ Research Fellow in Population Mental Health
 
 </main> <!-- /main -->
 <script>
+
+// 0. Search ignores accents.
+
+//    When the search box loads its index (search.json), an accent-free copy of any accented
+
+//    text is added in the visitor's browser. Nothing on the pages changes.
+
+(function () {
+
+  var originalFetch = window.fetch;
+
+  if (!originalFetch) return;
+
+  var strip = function (s) { return s.normalize("NFD").replace(/[\u0300-\u036f]/g, ""); };
+
+  window.fetch = function (input, init) {
+
+    var url = typeof input === "string" ? input : (input && input.url) || "";
+
+    var request = originalFetch.apply(this, arguments);
+
+    if (!/search\.json(\?|#|$)/.test(url)) return request;
+
+    return request.then(function (response) {
+
+      if (!response.ok) return response;
+
+      return response.clone().json().then(function (entries) {
+
+        entries.forEach(function (entry) {
+
+          var extra = [];
+
+          ["title", "section", "text"].forEach(function (field) {
+
+            var value = entry[field];
+
+            if (typeof value === "string") {
+
+              var plain = strip(value);
+
+              if (plain !== value) extra.push(plain);
+
+            }
+
+          });
+
+          if (extra.length) entry.text = (entry.text || "") + "\n" + extra.join("\n");
+
+        });
+
+        return new Response(JSON.stringify(entries), {
+
+          status: 200, headers: { "Content-Type": "application/json" }
+
+        });
+
+      }).catch(function () { return response; });
+
+    });
+
+  };
+
+})();
+
+</script>
+
+<script>
+
 document.addEventListener("DOMContentLoaded", function () {
 
+
+
   // 1. Links to other websites open in a new tab (everywhere: page text, menu, profile buttons).
+
   document.querySelectorAll("a[href]").forEach(function (link) {
+
     var url;
+
     try { url = new URL(link.getAttribute("href"), window.location.href); } catch (e) { return; }
+
     var external = (url.protocol === "http:" || url.protocol === "https:") &&
+
                    url.hostname !== window.location.hostname;
+
     if (external) {
+
       link.setAttribute("target", "_blank");
+
       link.setAttribute("rel", "noopener");
+
     }
+
   });
 
+
+
   // 2. Navbar drop-downs (e.g. Outputs):
+
   //    - On computers (mouse + wide screen): the menu opens on hover (see styles.scss),
+
   //      and clicking "Outputs" goes to the Outputs page.
+
   //    - On phones and tablets: tapping "Outputs" opens the menu as usual ("All outputs" is the first item).
+
   var desktop = window.matchMedia("(hover: hover) and (min-width: 992px)");
+
   document.querySelectorAll(".navbar .dropdown").forEach(function (dropdown) {
+
     var toggle = dropdown.querySelector(".dropdown-toggle");
+
     var firstItem = dropdown.querySelector(".dropdown-menu a.dropdown-item");
+
     if (!toggle || !firstItem) return;
+
     toggle.addEventListener("click", function (event) {
+
       if (desktop.matches) {
+
         event.preventDefault();
+
         event.stopPropagation();
+
         window.location.href = firstItem.href;
+
       }
+
     }, true);
+
   });
+
 });
+
 </script>
+
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -484,7 +586,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/margins-lab\.github\.io\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }

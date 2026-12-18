@@ -5,7 +5,8 @@ Public lab manual
 Turns the master Word document of the lab manual into the public version shown on the website.
 
   Master document : _private/lab-manual.docx   (never committed: _private/ is in .gitignore)
-  Public copy     : lab-manual-public.md       (generated; committed, so everyone can render the site)
+  Public copy     : _lab-manual-public.md      (generated; committed, so everyone can render the site;
+                                                the _ stops Quarto publishing it as a page of its own)
 
 What is removed from the public version:
   * Any heading whose text is just "Internal" or "Internal:" (any level), and everything under it,
@@ -26,7 +27,7 @@ local function project_path(rel)
 end
 
 local MASTER = project_path("_private/lab-manual.docx")
-local PUBLIC_COPY = project_path("lab-manual-public.md")
+local PUBLIC_COPY = project_path("_lab-manual-public.md")
 
 local function read_file(path, mode)
   local f = io.open(path, mode or "r")

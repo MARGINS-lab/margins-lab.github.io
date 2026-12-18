@@ -12,7 +12,7 @@ shortcodes:
 The text of this page is generated from the master Word document of the lab manual:
   1. Save the latest version as _private/lab-manual.docx (this folder is never uploaded to GitHub).
   2. Render the website. Sections under "Internal" headings are left out automatically.
-  3. Commit and push as usual (this updates lab-manual-public.md and the website, never the Word file).
+  3. Commit and push as usual (this updates _lab-manual-public.md and the website, never the Word file).
 See the README ("Lab manual") for details.
 -->
 
